@@ -1,1 +1,1 @@
-Burst counter: QF-BURST-17 (invented test data, #45 burst).
+Burst counter: QF-BURST-18 (invented test data, #45 burst).
