@@ -1,0 +1,61 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 983 >>
+stream
+BT /F1 18 Tf 72 740 Td (Fare table 2027) Tj ET
+BT /F1 11 Tf 72 700 Td (All fares are fictional. Valid from 2027-01-05.) Tj ET
+0.5 w
+72 640 m 512 640 l S
+72 616 m 512 616 l S
+72 592 m 512 592 l S
+72 568 m 512 568 l S
+72 544 m 512 544 l S
+72 640 m 72 544 l S
+182 640 m 182 544 l S
+292 640 m 292 544 l S
+402 640 m 402 544 l S
+512 640 m 512 544 l S
+BT /F1 11 Tf 78 624 Td (Route) Tj ET
+BT /F1 11 Tf 188 624 Td (Stops) Tj ET
+BT /F1 11 Tf 298 624 Td (Minutes) Tj ET
+BT /F1 11 Tf 408 624 Td (Fare) Tj ET
+BT /F1 11 Tf 78 600 Td (Hoa Sua) Tj ET
+BT /F1 11 Tf 188 600 Td (6) Tj ET
+BT /F1 11 Tf 298 600 Td (25) Tj ET
+BT /F1 11 Tf 408 600 Td (12000) Tj ET
+BT /F1 11 Tf 78 576 Td (La Xanh) Tj ET
+BT /F1 11 Tf 188 576 Td (9) Tj ET
+BT /F1 11 Tf 298 576 Td (40) Tj ET
+BT /F1 11 Tf 408 576 Td (15000) Tj ET
+BT /F1 11 Tf 78 552 Td (Doi Thong) Tj ET
+BT /F1 11 Tf 188 552 Td (4) Tj ET
+BT /F1 11 Tf 298 552 Td (18) Tj ET
+BT /F1 11 Tf 408 552 Td (9000) Tj ET
+BT /F1 11 Tf 72 514 Td (Total stops: 19.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001275 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1372
+%%EOF
