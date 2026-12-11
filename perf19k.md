@@ -8,11 +8,11 @@ Section 3. orchard fare window slot crew lamp warranty crew shuttle shift gate s
 
 Section 4. window route orchard pump slot seat seat schedule seat fare orchard shuttle seat notice orchard gate gate depot orchard fare shift route crew fare orchard schedule fare route.
 
-Section edit A. The Zephyrquill depot gate opens at 05:45 on weekdays (marker ZQ-S1A-7311).
+Section edit A. The Zephyrquill depot gate opens at 05:45 on weekdays (marker ZQ-S2A-7321).
 
 Section 6. warranty shuttle pump schedule crew ticket orchard depot lamp crew notice pump notice gate pump shuttle notice schedule seat fare window fare window route shuttle fare stop crew.
 
-Section edit B. The Zephyrquill shuttle crew changes at 13:15 (marker ZQ-S1B-7312).
+Section edit B. The Zephyrquill shuttle crew changes at 13:15 (marker ZQ-S2B-7322).
 
 Section 8. slot window window seat seat depot map route window warranty warranty route pump seat notice pump crew route shuttle warranty ticket shift orchard gate route orchard ticket map.
 
