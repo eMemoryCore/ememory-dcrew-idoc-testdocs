@@ -1,5 +1,9 @@
 # Lantern service
 
+## History
+
+The lantern was rebuilt in 1987 (invented).
+
 ## Purpose
 
 The lantern service lights the harbour of Quenby. 
