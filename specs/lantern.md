@@ -16,7 +16,7 @@ Purpose paragraph 5: the purpose team keeps record 5 in cabinet 5 and checks it 
 
 ## Timeout rule
 
-The lantern service waits 45 seconds for the tide sensor before it falls back to the paper chart. The owner is the night desk.
+The lantern service waits 60 seconds for the tide sensor before it falls back to the paper chart. The owner is the night desk.
 
 ## Colours
 
