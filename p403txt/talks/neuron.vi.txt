@@ -1,0 +1,150 @@
+Nơron là đơn vị cấu tạo nên hệ thần kinh chúng ta.
+Nơron gồm 3 phần chính:
+Các nhánh gai (dendrites), là những nhánh nhỏ của nơron nhận tín hiệu từ nơron khác,
+Thân (soma, cell body) chứa tất cả các bào quan chính của nơron như nhân tế bào (nucleus),
+và sợi trục (axon), được các bao myelin màu trắng, hình thành từ chất béo bao bọc.
+Các nhánh gai nhận tín hiệu từ các tế bào thần kinh khác thông qua chất dẫn truyền thần kinh.
+Chúng liên kết với các thụ thể trên nhánh gai, hoạt động như tín hiệu hóa học (Chemical signal).
+Liên kết này mở các kênh ion, cho phép các ion tích điện ra / vào tế bào,
+Chuyển tín hiệu hóa học thành tín hiệu điện.
+Do một nơron có thể nhận tín hiệu đầu vào từ rất nhiều nhánh gai,
+nếu những nhánh gai này làm thay đổi điện tích tới ngưỡng, 
+tế bào sẽ kích hoạt một điện thế xung lực (action potential).
+Tín hiệu điện này có thể chạy xuống sợi trục với tốc độ lên đến 100 m/s,
+nó sẽ kích hoạt giải phóng chất dẫn truyền thần kinh ở đầu bên 
+và lặp đi lặp lại đối với các nơron khác để truyền tín hiệu.
+Vì vậy, các nơron sử dụng chất dẫn truyền thần kinh như tín hiệu để giao tiếp, truyền tải thông tin cho nhau,
+và chúng sử dụng điện thế xung lực để truyền tín hiệu đó trong nội tại tế bào.
+Một số nơron rất dài, đặc biệt là những nơron đi từ tủy sống đến tận ngón chân,
+vì vậy sự di chuyển tín hiệu điện này là vô cùng quan trọng !
+Tại sao tế bào khởi điểm lại có điện tích để tạo tín hiệu?
+Nó dựa vào nồng độ các ion khác nhau giữa trong và ngoài tế bào.
+Ở ngoài tế bào có nhiều ion Na+, Cl- và Ca2+
+Ở trong tế bào có nhiều ion K+ và A- (để nói về các ion tích điện âm).
+Sự phân bố các ion khiến tế bào ở trạng thái nghỉ luôn tích điện âm
+khoảng -65 milivolt - đây được gọi là điện thế nghỉ của tế bào (resting membrane potential)
+khoảng -65 milivolt - đây được gọi là điện thế nghỉ của tế bào (resting membrane potential)
+Khi một chất dẫn truyền thần kinh liên kết với một thụ thể trên nhánh gai,
+một kênh ion liên kết phối tử sẽ mở ra, cho phép thấm chọn lọc các ion,
+tùy thuộc vào từng loại kênh.
+Ở trường hợp này, kênh ion liên kết phối tử sẽ 
+đáp ứng chất dẫn truyền thần kinh.
+Ví dụ, kênh ion Na+ khi có phối tử, nó sẽ mở ra và chep phép thấm ion Na+.
+Điện tích dương tăng khiến tế bào ít âm đi
+(thông thường là -65mV)
+tế bào sẽ mất phân cực. Giai đoạn này được gọi là khử cực (depolarization).
+Los neurotransmisores típicamente abren canales controlados por ligando a la vez,
+por lo que iones como el sodio o el calcio pueden entrar,
+mientras que otros iones como el potasio pueden salir,
+lo que significa que parte de la carga positiva sale de la célula.
+Al final, sumándolo todo, hay una entrada neta de carga positiva,
+y estamos ante un potencial post-sináptico excitador o EPSP.
+En contraste, la apertura sólo de canales de cloruro controlados pos ligando
+causará una entrada neta de carga negativa,
+creando un potencial postsináptico inhibitorio o IPSP
+haciendo al potencial de membrana más negativo, o sea, repolarizando la membrana.
+Ahora bien, un único EPSP o IPSP causa un cambio pequeño en el potencial de reposo
+pero conforme múltiples EPSP causan cambios desde muchas dendritas,
+en conjunto pueden llevar el potencial de membrana hasta un nivel de potencial umbral,
+típicamente alrededor de -55 milivoltios,
+aunque esto depende del tipo de tejido.
+Cuando el potencial llega al nivel umbral,
+desencadena la apertura de canales de sodio controlados por voltaje
+en una zona de la neurona denominada "cono axónico".
+Estos canales controlados por voltaje se abren en respuesta al cambio de potencial
+y cuando se abren el sodio entra rápido en el interior de la célula.
+El impacto de los iones sodio sobre el potencial de membrana 
+hace que otros canales de sodio controlados por voltaje próximos se abran también
+provocando esta reacción en cadena que se continúa todo a lo largo del axón,
+que no es otra que el potencial de acción.
+Y cuando esto sucede decimos que la neurona ha "disparado" o descargado.
+Una vez que los iones sodio han penetrado la membrana,
+la zona interna se carga positivamente en relación a la zona extracelular,
+hasta alrededor de +40 milivoltios.
+La despolarización termina cuando los canales de sodio ya no dejan entrar al sodio,
+lo cual es el fenómeno denominado inactivación.
+Pero este estado inactivado es diferente de cuando el canal está cerrado
+o del estado abierto, 
+que son los dos estados en que la mayoría de los otros canales están.
+El canal de sodio controlado por voltaje, sin embargo,
+es único porque presenta una compuerta de inactivación,
+que bloquea la entrada de sodio poco después de la despolarización,
+y permanece en este estado hasta que la célula se repolariza
+y el canal entra en el estado cerrado nuevamente
+y la compuerta de inactivación deja de bloquear la entrada.
+Aunque la compuerta de inactivación deje de bloquear la entrada,
+el canal está todavía cerrado, por lo no puede entrar sodio en la célula.
+El estado abierto es pues el único modo en que el sodio puede entrar por el canal,
+y lo es durante un intervalo muy corto de tiempo.
+Ahora, además de estos canales  de sodio controlados por voltaje
+también tenemos canales de potasio controlados por voltaje,
+que tienen una respuesta más lenta
+y no se abren hasta que los canales de sodio han sido inactivados.
+Después de la entrada inicial de sodio al interior de la célula,
+el potasio sale de la célula siguiendo su propio gradiente electroquímico
+retirando carga positiva y eliminando el efecto de la despolarización por sodio.
+Estos canales de potasio no presentan una compuerta de inactivación,
+y por tanto permanecen abiertos durante un tiempo ligeramente mayor
+lo que significa que durante un tiempo hay carga positiva saliendo de la célula
+y ello vuelve al potencial de membrana más negativo: repolarización.
+Durante la repolarización la célula también depende de la bomba de sodio-potasio,
+un transportador que pasa 3 iones sodio al exterior y 2 de potasio al interior.
+Durante la fase de repolarización la célula está en su período refractario absoluto,
+en que los canales de sodio están en estado inactivado y no responden a estímulos
+Este período refractario absoluto evita que los potenciales de acción...
+...se produzcan demasiado próximos en el tiempo
+y también hace que el potencial de acción se propague en una misma dirección.
+El efecto combinado de la bomba y la apertura prolongada de los canales de potasio
+genera un período en que la neurona se hiperpolariza respecto al potencial de reposo.
+Durante este período los canales de sodio vuelven a su estado cerrado inicial
+y durante un breve tiempo los canales de potasio permanecen abiertos.
+Este es el periodo refractario relativo,
+en que los canales de sodio están cerrados pero pueden ser activados,
+aunque, ya que los canales de potasio están abiertos y la membrana hiperpolarizada,
+se necesita un estímulo mayor para activarlos.
+Finalmente, conforme se cierran los canales de potasio,
+la neurona retorna a su potencial de membrana en reposo.
+Este rápido gráfico recapitula todo el proceso
+con el potencial de membrana en ordenadas y el tiempo en abscisas.  
+Primero empezamos con el potencial de membrana en reposo de -65 milivoltios
+y los canales de sodio y potasio controlados por voltaje están cerrados,
+recibiendo suficientes EPSPs como para llevar el potencial hasta el umbral de -55 mV
+haciendo que los canales de sodio controlados por voltaje se abran 
+y se llegue a un pico de potencial alrededor de +40 milivoltios,
+punto en el que los canales de sodio se resultan inactivados
+y tenemos el período refractario absoluto.
+Se abren entonces los canales de potasio controlados por voltaje
+y junto con la bomba de sodio-potasio se produce la repolarización
+saliendo tanto potasio que hiperpolariza la membrana.
+A continuación los canales de sodio entran en su estado cerrado de reposo
+mientras al mismo tiempo los canales de potasio empiezan a cerrarse,
+lo que significa que eetamos en el período refractario relativo
+hasta que finalmente se cierran y volvemos al estado de reposo.
+De acuerdo: este proceso de iones sodio entrando y despolarizando la membrana
+transmite la señal eléctrica a lo largo de todo el axón.
+Bien, pero realmente este proceso no es tan rápido
+y ahí es donde entra en juego la vaina de mielina lipídica
+presente en células gliales como las células de Schwann o los oligodendrocitos
+Estas regiones mielinizadas no poseen canales iónicos controlados por voltaje
+que atraviesen la membrana,
+de modo que los iones no pueden salir de la célula.
+Esto sólo sucede en los espacios situados entre una y otra vaina de mielina,
+denominados nodos de Ranvier,
+de modo que en vez de propagarse por medio de canales,
+las cargas en esencia saltan desde un nodo al siguiente.
+No obstante, ese no es el movimiento adecuado:
+estos iones tan sólo estarían difundiendo por el interior hasta el otro lado
+y eso es demasiado lento
+Lo que en realidad sucede es más bien que los iones sodio
+entran y empujan otros iones positivos que ya están dentro de la célula
+los cuales golpean a otros, y así sucesivamente
+hasta que esta onda de positividad llega hasta el siguiente nodo
+Las cargas que se mueven de este modo siguiendo la vaina de mielina
+se mueven rápido de verdad.
+El proceso se denomina conducción saltatoria,
+y parece como si el potencial de acción salta desde un nodo al siguiente.
+A modo de recapitulación muy breve:
+El potencial de acción sucede cuando las neuronas reciben suficientes EPSPs
+como para abrir canales de sodio controlados por voltaje.
+lo que ocasiona la despolarización rápida de la membrana de la neurona
+y la propagación de la señal eléctrica de un nodo a otro a lo largo del axón.

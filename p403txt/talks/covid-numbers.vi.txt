@@ -1,0 +1,317 @@
+Xin chào mọi người.
+Tôi tên là Pleuni Pennings.
+Giáo sư của trường Đại học 
+Bang San Francisco.
+Tôi làm video này cùng với
+hai đồng nghiệp--
+Brandon Ogbunu đến từ Đại học Brown
+và Senay Yitbarek
+đến từ UC Berkeley.
+Chúng tôi muốn nói với bạn
+về sự bùng phát
+chủng coronavirus mới, SARS-CoV-2,
+hay dịch COVID-19.
+Chúng tôi sẽ nói về cách thức
+truyền nhiễm của virus,
+bao nhiêu người cuối cùng
+có thể bị nhiễm bệnh
+và những gì chúng ta có thể làm
+để "làm phẳng" đường cong lây truyền (infection curve).
+"Làm phẳng" đường cong lây truyền
+nghĩa là làm chậm quá trình phát tán của dịch
+nhằm hạn chế số ca tử vong
+và nhập viện càng nhiều càng tốt.
+Tôi muốn bắt đầu video này
+với sự phủ nhận.
+Chúng tôi không phải là chuyên gia
+nghiên cứu COVID-19 và SARS-CoV-2,
+và chúng tôi không phải là bác sĩ y khoa,
+nhưng chúng tôi làm việc
+trên virus và các
+bệnh truyền nhiễm,
+và chúng tôi hy vọng rằng
+video này sẽ giúp
+các bạn nắm bắt thông tin tốt hơn
+Có hai đặc điểm 
+mà chúng ta cần biết
+và cần quan ngại đối với
+một dịch bệnh bất kỳ.
+Thứ nhất là 
+sự truyền nhiễm
+Thứ hai là
+độc lực của virus--
+tức là khả năng gây chết
+và tổn hại tới cơ thể
+nếu ai đó bị nhiễm bệnh.
+Đây không phải là đặc điểm quan trọng duy nhất,
+nhưng lại là đánh giá khởi đầu
+khi chúng ta mô tả dịch bệnh.
+Sự lây nhiễm thường được 
+tóm tắt bởi một hệ số gọi là
+'''Hệ số lây nhiễm cơ bản''' (R0).
+Chúng tôi sẽ bàn về điều này sau.
+Nhưng sự nguy hiểm đối với người nhiễm bệnh
+thường được tóm tắt bởi một chỉ số
+gọi là '''Tỷ lệ tử vong ca bệnh'''
+gọi tắt là '''CFR'''.
+Tỷ lệ tử vong ca bệnh
+là một tỷ lệ với cách tính
+Số người chết vì bệnh
+chia cho số người mắc bệnh.
+Trong trường hợp của virus corona này,
+chúng tôi đề cập đên tỷ lệ người
+nhiễm virus đã tử vong.
+Một điều đáng lưu tâm về 
+tỷ lệ tử vong ca bệnh
+là tính toán rất dễ
+đẻ ra nhiều sai sót.
+Ví dụ, trong giai đoạn khởi phát
+của dịch bệnh
+những trường hợp nổi bật
+là những trường hợp diễn biến xấu nhất--
+những người tử vong hoặc những người mắc bệnh
+diễn biến theo chiều hướng nghiêm trọng.
+Vấn đề mà COVID-19
+gây ra là
+nhiều người mắc bệnh
+có triệu chứng rất nhẹ.
+Ví dụ: nếu 500 người có biểu hiện
+các triệu chứng của bệnh
+và 10 người trong số họ tử vong,
+bạn sẽ xác định tỷ lệ tử vong ca bệnh
+là 2%.
+Nhưng điều gì sẽ xảy ra nếu có thêm
+500 người thực sự
+bị nhiễm bệnh nhưng có triệu chứng rất nhẹ 
+đến nỗi họ
+không cần đi chẩn đoán?
+Trong tình huống này, tỷ lệ tử vong ca bệnh chính xác hơn
+sẽ phải là 1%.
+Đây là một thách thức không ngừng đối với 
+ngành y tế công cộng--
+báo cáo về các con số mới nhất
+và thực tế nhất trong khi 
+phải để ý rằng những con số ước tính này
+có thể thay đổi.
+Một đặc điểm thú vị 
+của đợt bùng phát này
+--
+là tỷ lệ tử vong ca bệnh khác nhau giữa 
+các nhóm dân cư khác nhau.
+Lấy ví dụ, tỷ lệ tử vong ca bệnh
+tương đối cao đối với người trên 70 tuổi.
+Trẻ em dưới tuổi 10, thay vào đó,
+hầu như không bị ảnh hưởng
+Ngoài ra, căn bệnh này có vẻ như 
+thực sự tác động đến những người
+có tình trạng sức khỏe trước đó.
+Điều đáng lo ngại ở đây là
+một số người 
+không coi trọng loại virus này,
+bởi vì nó chủ yếu ảnh hưởng đến
+những người lớn tuổi,
+giống như kiểu "Ừ thì, người già dễ mắc bệnh.
+Thế là đúng quy luật
+sinh lão bệnh tử."
+Đây thực sự là một
+quan điểm sai lầm
+Các đợt bùng phát trước đây đã dạy chúng ta
+rằng cần phải quan tâm lẫn nhau.
+Ý tôi là, đại đa số
+mọi người
+biết đối tượng nào dễ
+bị ảnh hưởng nghiêm trọng.
+Và nhờ có tất cả các chỉ số tỷ lệ tử vong ca nhiễm
+được thống kê,
+cuối ngày, chúng ta biết
+một số cá nhân nhất định
+sẽ bị ảnh hưởng.
+Chúng ta đã bàn về
+tỷ lệ tử vong ca nhiễm,
+bây giờ hãy bàn về
+một số liệu khá nổi tiếng nhưng khó hiểu
+tên là '''Hệ số sinh sản cơ bản''' (basic
+reproduction number)
+Nhưng trước khi chúng ta bắt đầu, 
+hãy thử tưởng tượng
+để một dịch bệnh lây lan trong quần thể
+cần những yếu tố cần thiết nào.
+Đầu tiên, một cá thể nhạy cảm
+bị nhiễm virus
+Một khi cá thể
+bị nhiễm virus,
+cần ít nhất một các thể nữa bị nhiễm
+để lây lan ra quần thể.
+Khi một cá thể lây lan
+với số lượng nhiều hơn một cá thể,
+số lượng bị nhiễm sẽ tăng
+theo cấp số nhân,
+dẫn đến dịch bệnh.
+Ví dụ minh họa cho khái niệm 
+ '''Hệ số sinh sản cơ bản''', viết tắt
+là R0.
+Khi bùng phát dịch,
+một cá thể bị nhiễm bệnh
+sẽ lây nhiễm cho R0 cá thể,
+sau đó mỗi cá thể mới bị nhiễm bệnh
+lại lây tiếp cho R0 cá thể khác.
+cho đến khi dịch bệnh đạt đỉnh
+và diễn biến chậm xuống.
+Làm thế nào mà các nhà khoa học
+tính toán được hệ số R0?
+Có nhiều cách khác nhau
+đê tính R0.
+Một cách khá trực quan.
+Số người nhiễm bệnh
+sẽ phụ thuộc vào số ngày họ lây nhiễm,
+số người nhạy cảm mà họ gặp
+và khả năng dẫn đến
+nhiễm khuẩn
+Do đó, biện pháp rửa tay và tránh tụ tập đông người
+giúp làm giảm R0.
+Chúng ta có thể làm chậm quá trình phát tán
+dịch bằng cách duy trì R0 nhỏ hơn 1
+tức là cá nhân bị nhiễm bệnh
+ít gây phát tán cho người lành.
+Diễn biến của một bệnh dịch
+phụ thuộc vào một số yếu tố
+dịch tễ học chính,
+mà một trong số đó các nhà khoa học 
+vẫn còn đang nghiên cứu.
+Đầu tiên, có một lượng đáng kể
+số trường hợp nhiễm trùng tiền triệu chứng.
+Điều này làm cho việc giám sát
+và kiểm soát sớm dịch bệnh này
+là vô cùng quan trọng,
+bởi vì sự lây truyền có thể xảy ra
+trước khi xuất hiện các triệu chứng.
+Trường hợp không có triệu chứng
+là khó có thể lường trước được.
+Ước tính cho thấy 
+80% trường hợp mắc COVID-19
+là nhẹ hoặc
+không có triệu chứng,
+ngụ ý rằng kiểm soát dựa trên 
+triệu chứng xuất hiện là không đủ.
+Cuối cùng, thời gian kéo dài thời kỳ lây nhiễm
+đối với COVID-19
+vẫn còn là một dấu hỏi.
+Chẳng hạn, cúm A có
+thời gian lây nhiễm
+tương đối ngắn.
+Nhưng với trường hợp
+COVID-19, nó có thể kéo dài
+đến 10 ngày hoặc lâu hơn.
+Nếu xác định được R0, chúng ta
+sẽ lường trước được
+cách thức mà dịch bệnh
+lan truyền, phải vậy không?
+Ý tôi là R0 là chỉ số
+vô cùng quan trọng,
+bởi vì nó mô tả khả năng một dịch bệnh
+lây lan với tốc độ như thế nào.
+Nhưng như chúng tôi đã đề cập trước đó, nó
+mô tả con số trung bình của 
+nhiễm trùng thứ cấp
+trong bối cảnh trước đây không có người nào
+mắc bệnh
+Bạn có thể tưởng tượng
+trong nhiều tình huống,
+một số cá nhân đã mắc bệnh,
+và vì vậy hệ số R0 không
+dễ dự đoán như vậy.
+Hệ số không được thiết lập
+và nhiều thuộc tính của 
+một ổ dịch sẽ ảnh hưởng đến 
+độ chính xác của những chỉ số,
+đặc biệt là R0.
+Chúng ta phải lưu tâm về điều này.
+Và điều này giải thích tại sao 
+bạn lại thấy các giá trị R0 khác nhau
+Trong một biểu đồ.
+Đây là biểu đồ điều tra một khu vực.
+Chúng ta luôn tò mò về 
+lý do tại sao một căn bệnh
+dễ lây lan hơn ở một số khu vực
+hơn những khu vực khác.
+Chà, tôi hy vọng bạn hiểu rằng R0 
+không chỉ phản ảnh đến cách thức
+lây lan dịch bệnh, mà chính cách hành xử của chúng ta
+cũng ảnh hưởng đến R0.
+Nhiều người ở trong cùng một không gian
+khi đi chơi sẽ gia tăng R0.
+Nhưng mọi người chịu ngồi yên nhà
+và rửa tay
+thường xuyên--
+sẽ giúp giảm R0.
+Đây chính là lý do tại sao mà
+thành phố phải hủy bỏ các sự kiện.
+Họ muốn làm chậm
+sự lây lan của virus.
+Vâng, trong số bạn đang xem video này
+có thể nghĩ,
+việc làm chậm lây lan 
+là kéo dài thời gian xảy ra dịch--
+sao không lay lan hết
+luôn cho xong cả thể?
+Việc làm chậm lây lan
+tạo nên sự khác biệt lớn, đặc biệt
+là số lượng người bị nhiễm bệnh
+'''cùng một lúc'''.
+Nếu quá nhiều người nhiễm bệnh
+'''cùng một lúc''',
+sẽ dẫn đến
+quá tải bệnh viện.
+Tưởng tượng là 1% dân số Mỹ
+đều bị nhiễm bệnh cùng một lúc.
+Tức là 3,3 triệu người.
+Tưởng tượng tiếp là 1% trong số họ cần
+nằm trong phòng hồi sức tích cực (ICU).
+Tức là 33 000 người.
+Thế tức là chiếm 1/3
+tổng số giường bệnh trong phòng HSTC.
+Hãy tưởng tượng đến cảnh
+những bệnh nhân mắc bệnh khác 
+không còn giường để nằm.
+Việc làm chậm quá trình phát tán dịch
+giúp ta bố trí đủ bệnh viện
+giường, bác sĩ và điều dưỡng 
+để có thể chăm sóc mọi người
+Các nhà dịch tễ học ước tính 
+cuối cùng, 20% đến 60% trong số chúng ta
+sẽ nhiễm virus corona.
+Như vậy ví dụ 1% mà tôi nêu trên
+thực sự khá là hẹp hòi.
+Nhưng nếu chúng ta giảm R0 bằng cách
+rửa tay hoặc hoãn sự kiện,
+chúng ta sẽ "làm phẳng" đường cong lây truyền.
+Và lich sử cho thấy
+việc này có thể thực hiện được.
+Trong dịch cúm Tây Ban Nha 1918
+một số thành phố nhanh chóng
+hoãn tổ chức sự kiện
+và đóng cửa trường học.
+Nhiều sinh mạng được cứu chữa.
+Biểu đồ này
+thể hiện số người
+tử vong trong
+dịch cúm Tây Ban Nha 1918
+tại Philadelphia và St. Louis.
+Philadelphia mất tận hai tuần mới
+ra lệnh hoãn sự kiện
+trong khi đó St. Louis 
+hành động chỉ có hai ngày
+Bạn có thể thấy đường cong ở
+St. Louis "bằng phẳng" hơn
+và số người tử vong ít hơn.
+Do vậy đây chính là thông điệp mà chúng tôi, ba nhà nghiên cứu 
+áp dụng toán học trong nghiên cứu sinh học,
+gửi gắm cho các bạn,
+cho các thống đốc, thị trưởng, bộ trưởng,
+và tổng thống, chính phủ trên
+toàn thế giới
+hãy thực hiện mọi biện pháp để
+làm giảm R0, "làm phẳng" đường cong này.
+Cảm ơn các bạn
+đã theo dõi và nếu các bạn có câu hỏi nào
+hãy nhắn cho chúng tôi biết nhé.

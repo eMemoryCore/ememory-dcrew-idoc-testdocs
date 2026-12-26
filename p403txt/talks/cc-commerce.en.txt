@@ -1,0 +1,121 @@
+How Creative Commons licenses can interact with commerce.
+Creative Commons licenses give authors and creators a simple way to mark their creative work with the freedoms they intended to carry.
+Many people have asked us how CC licenses might interact with other arrangements the creator might want to make.
+For example, a deal with a commercial publisher or a commercial distributor.
+Would a CC license conflict with these other deals?
+Are they inconsistent?
+The short answer is no.
+As long as the other deal is not exclusive, a CC license cannot conflict with another agreement.
+This short video will explain why.
+CC licenses are copyright licenses.
+They license to others the right to use in specified ways some piece of copyrighted work.
+But to see how they function, let's begin with just a copyright.
+What does a copyright mean?
+How does it work?
+A copyright gives the author a bunch of exclusive rights.
+So if you want to copy or distribute a piece of creative work that someone else owns the copyright to, you need permission from the copyright owner.
+Likewise, if you want to publicly perform a copyrighted work, you need permission from the copyright owner.
+Or, if you want to display a copyrighted work, or make a derivative work based upon a copyrighted work,
+or digitally publicly perform a copyrighted work, like say in a podcast, you need permission from the copyright owner.
+All of these rights are reserved to the copyright owner by default—thus the infamous all rights reserved slogan.
+Now let's add another icon that strictly speaking is not an exclusive right of copyright, but which will be useful when we compare the default of copyright to a CC license.
+This is the right to make commercial use of a copyrighted work.
+So, again, here are all the rules.
+You can't do any of these things with a copyrighted work, especially for a commercial purpose, without permission from the copyright owner, unless your particular use is deemed to be a fair use.
+So picture copyright is a broken record.
+Don't do this or this or this or this or this or this unless you get permission first or unless your lawyer can convince a judge your use would be a fair use.
+Okay, so now that you have a basic idea about copyright, let's return to the question at hand.
+How does a CC license interact with other deals?
+Let's ask that question first about copyright itself.
+How does copyright interact with other deals?
+For example, let's say you made a great new video.
+Automatically, that video is copyrighted.
+That means, automatically, you have all the exclusive rights copyright grants you.
+The law has given you these powers simply because you created something new.
+Now imagine you enter into a deal with a company—let's call it Vevver.
+That deal says, basically, if you enter your video into our distribution system, we'll add an advertisement to the end of the video, and we'll give you fifty percent of the resulting ad revenue.
+After a while, you start receiving checks from Vevver.
+You're very happy.
+But imagine now a little nag.
+Call him the C-Nag, where C stands for copyright.
+And the C-Nag says "Hey, this deal is inconsistent with your copyright.
+"Copyright says people can't copy your work.
+"It says people can't distribute your work.
+"And it says people especially can't do these things for commercial purposes.
+"And yet that's just what this deal is doing.
+"It's facilitating a massive amount of copying and distribution of your work, all for commercial purposes.
+"It violates your copyright."
+Now, obviously, the C-Nag is just confused.
+What copyright law says is this: "Here are the things you can't do with my copyrighted work unless you have a deal with me."
+Copyright law doesn't forbid you from making a deal with someone.
+In fact, making a deal is the whole point.
+With an agreement, anything is possible.
+So what your exciting new commercial deal with Vevver means is that you're saying to the world through your copyright: don't do any of these things—copy, distribute, et cetera—without my permission.
+And you're saying to everyone affiliated with Vevver: please copy, distribute, etc.,
+as long as I get paid according to my deal with Vevver.
+Okay, so how does Creative Commons change this?
+What's different about CC licensed content relative to content that's simply copyrighted?
+Well, the simplest way to understand a CC license is to imagine it is creating a different regime of copyright law.
+It isn't really—it's simply a license that effectively changes some of the defaults of copyright law.
+But to make it simple, just imagine that a CC license changes copyright law for your particular work.
+So, for example, if this is again the string of icons that represents copyright law, then here's how that string gets modified by one of our six core licenses, our Attribution-NonCommercial-NoDerivs license.
+This CC license gives the world the freedom to do certain things with the creative work without the need to ask the copyright owner first.
+A CC license doesn't change fair use.
+But in addition to that freedom, this license gives everyone in the world the freedom to copy, distribute, publicly perform, display, and digitally publicly perform the work, as long as these things aren't being done for commercial purposes.
+The one obligation the CC license imposes that copyright alone does not is the obligation to give attribution.
+If you use a CC licensed work, you must give credit to its author.
+So imagine again that you've created this great new video, and imagine you've discovered this company, Vevver, who has come up with a very cool way for you to earn money by distributing your video in their system.
+So you upload your video to Vevver, under the CC Attribution-NonCommercial-NoDerivs license.
+Vevver places an ad at the end of your video, and when it's played, you get paid.
+You then post the video in as many places as you can think of, and soon, millions of people are watching your video, and you're making a bunch of cash,
+when along comes the C-Nag with the very same complaint.
+"Hey," the C-Nag says, "wait a minute. This CC license may say it's okay to copy and distribute, et cetera, but it explicitly says you can't do these things for commercial purposes.
+"The Vevver agreement is plainly a commercial agreement.
+"It pays distributors for the use of your CC-licensed work.
+"So it obviously conflicts with the CC license."
+But again, the C-Nag has just missed the point.
+The CC license, like copyright law, sets the defaults for anyone in the world.
+It says, "Unless you have a different agreement with me, these are the things you can and can't do."
+And the agreement with Vevver is a different agreement.
+Nothing in the CC license bans you from making this agreement.
+Indeed, the CC license is non-exclusive.
+And non-exclusive means you, as the copyright owner, are free to make whatever deals you want with others.
+The CC license simply sets the default terms for people with whom you don't have an agreement.
+So, say you're surfing the web and you find a cool video with a CC license that says you're free to copy and distribute the video as long as you don't do it for commercial purposes.
+So you download the video and post it on your blog.
+That's totally fine.
+It's just the kind of thing the CC license gives you the right to do.
+But then imagine that you sign up with Vevver to share the CC licensed videos in their system.
+Now you've got even more rights.
+because you've entered into an agreement with Vevver and hence indirectly with the various videos copyright owners that says that if you distribute Vevverized videos on your blog, Vevver will pay you.
+That's of course a commercial use of the videos, but it's authorized, not by the CC license, but by the agreement with Vevver.
+And again, nothing in the CC license would block you from entering into such an agreement with Vevver, at least as long as the agreement with Vevver was not exclusive.
+Okay, so here's what we've learned so far.
+Both a copyright and a CC license set the default terms for a piece of creative work.
+These terms govern people who don't have any other agreements with the copyright owner.
+and both a copyright and a CC license permit the creator to enter into different deals with people.
+So a non-commercial license says, "Anyone in the world can use this for non-commercial purposes without having to come to me for permission.
+"But if you want to make a commercial use of this, give me a call and we'll make a deal."
+And so, if you distribute your video under a non-commercial license, and then TV sees it and loves it, they can call you and say, "Hey, we want to run your cool video."
+"How much?"
+And so, with both ordinary copyright and content license under a CC license, the author is free to enter into other deals.
+A deal applies to whoever signs into it.
+The CC license and copyright set the defaults for everyone else in the world.
+The one important difference, however, between copyright and a CC license is that there is one type of agreement you can't enter into with a CC license that you can enter into with ordinary copyright, and that's an exclusive license.
+With video governed simply by ordinary copyright, you're free to enter into an exclusive deal.
+But with a video governed by a CC license, you're not.
+So enter the Hollywood lawyer type puffing his cigar.
+"Ha, see? I told you the CC license was bad for you.
+"You can't have an exclusive deal if you use a CC license."
+And in Hollywood, the exclusive is everything.
+Well, it used to be everything, but what many, indeed millions of people are beginning to recognize is that the viral spread of creativity depends upon non-exclusivity.
+To encourage a wide range of people to spread your work, you have to allow them to spread it.
+And so the bet that many people make with the CC license is that the gain you get from freedom far outweighs any cost from non-exclusivity.
+especially when any truly commercial use will require the permission of the copyright owner anyway.
+But won't people just copy and distribute the video anyway?
+This is actually the hardest question for us to answer, because of course, the answer today is largely yes.
+But as we've seen as the copyright wars have spread, this activity, technically illegal, simply gives lawyers an easy way to prove to politicians
+that the internet is simply a haven for piracy.
+We want to show the world that it's not, and one clear and simple way is for more and more content to clearly express the freedom that the creator intended.
+Millions of creators are now using CC licenses to express the freedoms that people can enjoy by default with their creativity.
+And all those creators remain open to striking different deals with innovative entrepreneurs who have cool new ways to make the internet work for creators.

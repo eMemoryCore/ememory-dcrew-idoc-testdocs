@@ -1,0 +1,123 @@
+Giấy phép Creative Commons có thể tương tác với thương mại như thế nào.
+Giấy phép Creative Commons cung cấp cho tác giả và người sáng tạo một cách đơn giản để đánh dấu tác phẩm sáng tạo của họ bằng các quyền tự do mà họ dự định mang lại.
+Nhiều người đã hỏi chúng tôi giấy phép CC có thể tương tác như thế nào với các thỏa thuận khác mà người sáng tạo có thể muốn thực hiện.
+Ví dụ: thỏa thuận với nhà xuất bản thương mại hoặc nhà phân phối thương mại.
+Giấy phép CC có xung đột với các thỏa thuận khác này không?
+Chúng có mâu thuẫn không?
+Câu trả lời ngắn gọn là không.
+Miễn là thỏa thuận khác không độc quyền, giấy phép CC không thể xung đột với thỏa thuận khác.
+Video ngắn này sẽ giải thích lý do tại sao.
+Giấy phép CC là giấy phép bản quyền.
+Chúng cấp phép cho người khác quyền sử dụng theo những cách cụ thể một số tác phẩm có bản quyền.
+Nhưng để xem chúng hoạt động như thế nào, chúng ta hãy bắt đầu với bản quyền.
+Bản quyền có nghĩa là gì?
+Nó hoạt động như thế nào?
+Bản quyền trao cho tác giả một loạt các quyền độc quyền.
+Vì vậy, nếu bạn muốn sao chép hoặc phân phối một tác phẩm sáng tạo mà người khác sở hữu bản quyền, bạn cần có sự cho phép của chủ sở hữu bản quyền.
+Tương tự như vậy, nếu bạn muốn công khai thực hiện một tác phẩm có bản quyền, bạn cần có sự cho phép của chủ sở hữu bản quyền.
+hoặc nếu bạn muốn hiển thị một tác phẩm có bản quyền hoặc tạo một tác phẩm phái sinh dựa trên một tác phẩm có bản quyền,
+hoặc thực hiện công khai kỹ thuật số một tác phẩm có bản quyền, như trong podcast, bạn cần có sự cho phép của chủ sở hữu bản quyền.
+Tất cả các quyền này đều được dành riêng cho chủ sở hữu bản quyền theo mặc định, do đó có khẩu hiệu khét tiếng là mọi quyền được bảo lưu.
+Bây giờ chúng ta hãy thêm một biểu tượng khác mà xét về mặt nghiêm ngặt thì không phải là quyền độc quyền của bản quyền, nhưng sẽ hữu ích khi chúng ta so sánh mặc định của bản quyền với giấy phép CC.
+Đây là quyền sử dụng thương mại một tác phẩm có bản quyền.
+Vậy, một lần nữa, đây là tất cả các quy tắc.
+Bạn không thể làm bất kỳ điều nào trong số những điều này với một tác phẩm có bản quyền, đặc biệt là cho mục đích thương mại, mà không có sự cho phép của chủ sở hữu bản quyền, trừ khi việc sử dụng cụ thể của bạn được coi là sử dụng hợp lý.
+Vậy bản quyền hình ảnh là một kỷ lục bị phá vỡ.
+Đừng làm điều này hay điều này hay điều này hay điều này hay điều này hay điều này trừ khi bạn xin phép trước hoặc trừ khi luật sư của bạn có thể thuyết phục thẩm phán rằng việc sử dụng của bạn sẽ là sử dụng hợp lý.
+Được rồi, bây giờ bạn đã có ý tưởng cơ bản về bản quyền, chúng ta hãy quay lại câu hỏi đang bàn.
+Giấy phép CC tương tác với các giao dịch khác như thế nào?
+Trước tiên, chúng ta hãy hỏi câu hỏi đó về bản quyền.
+Bản quyền tương tác với các giao dịch khác như thế nào?
+Ví dụ, giả sử bạn đã tạo một video mới tuyệt vời.
+Tự động video đó có bản quyền.
+Điều đó có nghĩa là, tự động, bạn có tất cả các quyền độc quyền mà bản quyền cấp cho bạn.
+Luật pháp đã trao cho bạn những quyền hạn này chỉ vì bạn đã tạo ra một cái gì đó mới.
+Bây giờ hãy tưởng tượng bạn tham gia vào một thỏa thuận với một công ty, chúng ta hãy gọi là Vever.
+Thỏa thuận đó nói rằng, về cơ bản, nếu bạn nhập video của mình vào hệ thống phân phối của chúng tôi, chúng tôi sẽ thêm một quảng cáo vào cuối video và chúng tôi sẽ cung cấp cho bạn năm mươi phần trăm doanh thu quảng cáo thu được.
+Sau một thời gian, bạn bắt đầu nhận được séc từ Weber.
+Bạn rất vui.
+Nhưng hãy tưởng tượng bây giờ một chút cằn nhằn.
+Gọi anh ta là C-Nag, trong đó C là viết tắt của bản quyền.
+Và C-Nag nói, này, thỏa thuận này không phù hợp với bản quyền của bạn.
+Bản quyền nói rằng mọi người không thể sao chép tác phẩm của bạn.
+Nó nói rằng mọi người không thể phân phối tác phẩm của bạn.
+Và nó nói rằng mọi người đặc biệt không thể làm những điều này cho mục đích thương mại.
+Và đó chính xác là những gì thỏa thuận này đang thực hiện.
+Nó tạo điều kiện cho một lượng lớn việc sao chép và phân phối tác phẩm của bạn, tất cả đều vì mục đích thương mại.
+Nó vi phạm bản quyền của bạn.
+Rõ ràng là CNAG chỉ đang bối rối.
+Luật bản quyền nói rằng đây là những điều bạn không thể làm với tác phẩm có bản quyền của tôi trừ khi bạn có thỏa thuận với tôi.
+Luật bản quyền không cấm bạn thực hiện thỏa thuận với ai đó.
+Trên thực tế, thực hiện thỏa thuận chính là toàn bộ vấn đề.
+Với một thỏa thuận, mọi thứ đều có thể.
+Vậy thì thỏa thuận thương mại mới thú vị của bạn với Weber có nghĩa là bạn đang nói với thế giới thông qua bản quyền của mình rằng, đừng làm bất kỳ điều nào trong số những điều này, sao chép, phân phối, v.v., mà không có sự cho phép của tôi.
+Và bạn đang nói với mọi người có liên kết với Vever, hãy sao chép, phân phối, v.v.
+Miễn là tôi được trả tiền theo thỏa thuận của tôi với Vever.
+Được rồi, vậy Creative Commons thay đổi điều này như thế nào?
+Nội dung được cấp phép CC có gì khác biệt so với nội dung chỉ có bản quyền?
+Vâng, cách đơn giản nhất để hiểu giấy phép CC là tưởng tượng rằng nó đang tạo ra một chế độ luật bản quyền khác.
+Thực ra không phải vậy, nó chỉ là một giấy phép thực sự thay đổi một số mặc định của luật bản quyền.
+Nhưng để đơn giản, hãy tưởng tượng rằng giấy phép CC thay đổi luật bản quyền cho tác phẩm cụ thể của bạn.
+Vì vậy, ví dụ, nếu đây một lần nữa là chuỗi biểu tượng đại diện cho luật bản quyền, thì đây là cách chuỗi đó được sửa đổi theo một trong sáu giấy phép cốt lõi của chúng tôi, giấy phép ghi rõ nguồn gốc phi thương mại không phái sinh của chúng tôi.
+Giấy phép CC này trao cho thế giới quyền tự do làm một số việc nhất định với tác phẩm sáng tạo mà không cần phải hỏi chủ sở hữu bản quyền trước.
+Giấy phép CC không thay đổi việc sử dụng hợp lý.
+Nhưng ngoài sự tự do đó, giấy phép này còn trao cho mọi người trên thế giới quyền tự do sao chép, phân phối, biểu diễn công khai, hiển thị và biểu diễn công khai kỹ thuật số tác phẩm, miễn là những việc này không được thực hiện vì mục đích thương mại.
+Nghĩa vụ duy nhất mà giấy phép CC áp đặt mà bản quyền không áp dụng là nghĩa vụ ghi rõ nguồn.
+Nếu bạn sử dụng tác phẩm được cấp phép CC, bạn phải ghi rõ tác giả.
+Hãy tưởng tượng lại rằng bạn đã tạo ra video mới tuyệt vời này và tưởng tượng rằng bạn đã khám phá ra công ty này, Bever, đã nghĩ ra một cách rất hay để bạn kiếm tiền bằng cách phân phối video của mình trong hệ thống của họ.
+Vì vậy, bạn tải video của mình lên VEVER, theo giấy phép NodeRivs ghi rõ nguồn CC phi thương mại.
+VEVER đặt một quảng cáo ở cuối video của bạn và khi quảng cáo được phát, bạn sẽ được trả tiền.
+Sau đó, bạn đăng video ở nhiều nơi mà bạn có thể nghĩ đến và chẳng mấy chốc, hàng triệu người sẽ xem video của bạn và bạn kiếm được một khoản tiền lớn.
+tiền mặt, khi CNAG xuất hiện với cùng một khiếu nại.
+Này, CNAG nói, đợi đã, giấy phép CC này có thể nói rằng sao chép và phân phối là được, v.v., nhưng nó nói rõ rằng bạn không thể làm những điều này cho mục đích thương mại.
+Thỏa thuận Weber rõ ràng là một thỏa thuận thương mại.
+Thỏa thuận này trả tiền cho các nhà phân phối để sử dụng tác phẩm có giấy phép CC của bạn.
+Vì vậy, rõ ràng là nó xung đột với giấy phép CC.
+Nhưng một lần nữa, CNAG đã bỏ lỡ vấn đề chính.
+Giấy phép CC, giống như luật bản quyền.
+đặt mặc định cho bất kỳ ai trên thế giới.
+Nó nói rằng, trừ khi bạn có một thỏa thuận khác với tôi, đây là những điều bạn có thể và không thể làm.
+Và thỏa thuận với Weber là một thỏa thuận khác.
+Không có điều khoản nào trong giấy phép CC cấm bạn thực hiện thỏa thuận này.
+Thật vậy, giấy phép CC không độc quyền.
+Và không độc quyền có nghĩa là bạn, với tư cách là chủ sở hữu bản quyền, được tự do thực hiện bất kỳ giao dịch nào bạn muốn với người khác.
+Giấy phép CC chỉ đơn giản là thiết lập các điều khoản mặc định cho những người mà bạn không có thỏa thuận.
+Vì vậy, giả sử bạn đang lướt web và bạn tìm thấy một video thú vị có giấy phép CC nói rằng bạn được tự do sao chép và phân phối video miễn là bạn không làm điều đó cho mục đích thương mại.
+Vì vậy, bạn tải video xuống và đăng lên blog của mình.
+Hoàn toàn ổn.
+Đó chỉ là loại việc mà giấy phép CC trao cho bạn quyền để làm.
+Nhưng sau đó hãy tưởng tượng rằng bạn đăng ký với Weber để chia sẻ các video có giấy phép CC trong hệ thống của họ.
+Bây giờ bạn có nhiều quyền hơn nữa.
+vì bạn đã ký kết thỏa thuận với Vevver và do đó gián tiếp với nhiều chủ sở hữu bản quyền video khác nhau, trong đó nêu rằng nếu bạn phân phối video đã được Vevver hóa trên blog của mình, Vevver sẽ trả tiền cho bạn.
+Tất nhiên, đó là việc sử dụng video cho mục đích thương mại, nhưng việc này được ủy quyền không phải theo giấy phép CC mà theo thỏa thuận với Weber.
+Và một lần nữa, không có điều gì trong giấy phép CC ngăn cản bạn ký kết thỏa thuận như vậy với Weber, ít nhất là miễn là thỏa thuận với Weber không phải là độc quyền.
+Được rồi, đây là những gì chúng ta đã học được cho đến nay.
+Cả bản quyền và giấy phép CC đều đặt ra các điều khoản mặc định cho một tác phẩm sáng tạo.
+Các điều khoản này áp dụng cho những người không có bất kỳ thỏa thuận nào khác với chủ sở hữu bản quyền.
+và cả bản quyền và giấy phép CC đều cho phép người sáng tạo ký kết các giao dịch khác nhau với mọi người.
+Vì vậy, giấy phép phi thương mại có nghĩa là bất kỳ ai trên thế giới cũng có thể sử dụng cho mục đích phi thương mại mà không cần phải xin phép tôi.
+Nhưng nếu bạn muốn sử dụng thương mại, hãy gọi cho tôi và chúng ta sẽ thỏa thuận.
+Và như vậy, nếu bạn phân phối video của mình theo giấy phép phi thương mại và MTV thấy và thích nó, họ có thể gọi cho bạn và nói, này, chúng tôi muốn phát video tuyệt vời của bạn.
+Bao nhiêu?
+Và như vậy, với cả bản quyền thông thường và giấy phép nội dung theo giấy phép CC, tác giả được tự do tham gia vào các thỏa thuận khác.
+Thỏa thuận áp dụng cho bất kỳ ai ký vào thỏa thuận đó.
+Giấy phép CC và bản quyền đặt mặc định cho mọi người khác trên thế giới.
+Tuy nhiên, một điểm khác biệt quan trọng giữa bản quyền và giấy phép CC là có một loại thỏa thuận mà bạn có thể tham gia với giấy phép CC giống như với bản quyền thông thường, đó là giấy phép độc quyền.
+Với video chỉ được quản lý bởi bản quyền thông thường, bạn được tự do tham gia vào một thỏa thuận độc quyền.
+Nhưng với video được quản lý bởi giấy phép CC, bạn không được tự do tham gia vào một thỏa thuận độc quyền.
+Vậy thì hãy vào vai luật sư Hollywood đang phì phèo điếu xì gà.
+Ha, thấy chưa?
+Tôi đã nói với bạn rằng giấy phép CC không tốt cho bạn mà.
+Bạn không thể có một thỏa thuận độc quyền nếu bạn sử dụng giấy phép CC.
+Và ở Hollywood, độc quyền là tất cả.
+Vâng, trước đây nó là tất cả, nhưng điều mà hàng triệu người, thậm chí là hàng triệu người đang bắt đầu nhận ra là sự lan truyền sáng tạo phụ thuộc vào tính không độc quyền.
+Để khuyến khích nhiều người truyền bá tác phẩm của bạn, bạn phải cho phép họ truyền bá nó.
+Và vì vậy, nhiều người đặt cược với giấy phép CC rằng lợi ích bạn nhận được từ sự tự do lớn hơn nhiều so với bất kỳ chi phí nào từ tính không độc quyền.
+đặc biệt là khi bất kỳ mục đích sử dụng thực sự mang tính thương mại nào cũng sẽ yêu cầu sự cho phép của chủ sở hữu bản quyền.
+Nhưng dù sao thì mọi người sẽ không sao chép và phân phối video sao?
+Đây thực sự là câu hỏi khó trả lời nhất của chúng tôi, vì tất nhiên, câu trả lời ngày nay phần lớn là có.
+Nhưng như chúng ta đã thấy khi các cuộc chiến tranh bản quyền lan rộng, hoạt động này, bất hợp pháp về mặt kỹ thuật, chỉ đơn giản mang lại cho các luật sư một cách dễ dàng để chứng minh với các chính trị gia
+rằng Internet chỉ đơn giản là nơi trú ẩn của vi phạm bản quyền.
+Chúng tôi muốn cho thế giới thấy rằng điều đó không phải như vậy và một cách rõ ràng và đơn giản là ngày càng có nhiều nội dung thể hiện rõ ràng quyền tự do mà người sáng tạo mong muốn.
+Hàng triệu người sáng tạo hiện đang sử dụng giấy phép CC để thể hiện các quyền tự do mà mọi người có thể được hưởng theo mặc định bằng khả năng sáng tạo của họ.
+Và tất cả những người sáng tạo đó vẫn sẵn sàng thực hiện các thỏa thuận khác nhau với các doanh nhân đổi mới, những người có những cách thức mới thú vị để khiến Internet hoạt động hiệu quả cho người sáng tạo.

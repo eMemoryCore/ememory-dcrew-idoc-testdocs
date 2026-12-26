@@ -1,0 +1,275 @@
+1
+00:00:04,000 --> 00:00:10,000
+Vào năm 2014, tại đỉnh ngọn núi Cerro Amazones ở trung tâm sa mạc Atacama tại Chile,
+
+2
+00:00:10,000 --> 00:00:14,000
+đã được san phẳng bằng một vụ nổ cực lớn.
+
+3
+00:00:15,000 --> 00:00:18,420
+Với kết quả là một khu đất bằng phẳng,
+
+4
+00:00:18,420 --> 00:00:23,300
+đặt nền móng đầu tiên cho dự án lớn nhất từ trước tới nay của ESO.
+
+5
+00:00:23,700 --> 00:00:27,880
+- xây dựng Kính thiên văn Cực Lớn châu Âu (European Extremely Large Telescope),
+
+6
+00:00:27,880 --> 00:00:30,240
+hoặc viết tắt là E-ELT.
+
+7
+00:00:31,000 --> 00:00:36,000
+Hiện tại ESO đã trao bản hợp đồng lớn nhất trong nền thiên văn học trên mặt đất
+
+8
+00:00:36,000 --> 00:00:41,000
+-- cho việc xây dựng mái vòm và cấu trúc kính thiên văn của E-ELT.
+
+9
+00:00:41,000 --> 00:00:47,000
+Vì vậy, đây là một dịp tốt để xem kính E-ELT trông như thế nào.
+
+10
+00:00:52,660 --> 00:00:54,660
+Đây là chương trình ESOcast!
+
+11
+00:00:54,660 --> 00:00:58,760
+Với nền khoa học hiện đại và những chuyện hậu trường tại ESO,
+
+12
+00:00:58,760 --> 00:01:02,000
+Đài thiên văn Phía Nam của châu Âu.
+
+13
+00:01:10,300 --> 00:01:13,780
+Tập 84 // Giới thiệu Thiết kế Mới của Kính E-ELT
+
+14
+00:01:14,000 --> 00:01:21,560
+Cách Đài thiên văn Paranal không xa, Cerro Armazones sẽ là nhà của E-ELT,
+
+15
+00:01:21,560 --> 00:01:26,000
+một trong những thế hệ tiếp theo của kính thiên văn khổng lồ.
+
+16
+00:01:26,000 --> 00:01:33,240
+Một tấm gương chính có đường kính 39m, và một mái vòm bảo vệ cao gần 80 m,
+
+17
+00:01:33,240 --> 00:01:38,440
+là một trong những dự án thiên văn học lớn nhất từng được thực hiện
+
+18
+00:01:38,440 --> 00:01:42,000
+- thực sự là một chiếc kính thiên văn cực đại!
+
+19
+00:01:45,000 --> 00:01:51,000
+E-ELT cũng như bao kính thiên văn khổng lồ khác, một kính thiên văn phản xạ
+
+20
+00:01:51,000 --> 00:01:56,340
+-- gương là yếu tố then chốt để kính hoạt động, và có đến tận năm tấm.
+
+21
+00:01:58,000 --> 00:02:01,000
+Bằng cách phản xạ ánh sáng từ gương này sang gương khác,
+
+22
+00:02:01,000 --> 00:02:05,000
+thiết kế này làm cho chiếc kính thiên văn tương đối chắc chắn và gọn.
+
+23
+00:02:05,000 --> 00:02:13,000
+Nếu không có tổ hợp gương để phản xạ ánh sáng, chiếc kính sẽ còn lớn hơn nữa!
+
+24
+00:02:13,000 --> 00:02:16,040
+Tổ hợp gương còn có thể được dùng làm công cụ điều chỉnh
+
+25
+00:02:16,040 --> 00:02:18,680
+nhằm thu được càng nhiều hình ảnh chất lượng càng tốt.
+
+26
+00:02:20,000 --> 00:02:26,580
+Gương chính được được phân đoạn thành 798 gương nhỏ,
+
+27
+00:02:26,580 --> 00:02:33,000
+hợp lại tạo nên một bề mặt phản xạ có đường kính 39m.
+
+28
+00:02:35,000 --> 00:02:42,000
+Ánh sáng mờ từ nhiều thiên thể ở xa được phản xạ từ gương chính sang bốn gương khác,
+
+29
+00:02:42,000 --> 00:02:49,200
+cuối cùng được chuyển đến khu tập trung, nơi các thiết bị khoa học phức tạp sẽ được lắp đặt.
+
+30
+00:02:50,000 --> 00:02:53,000
+Gương M4 là một loại gương đặc biệt.
+
+31
+00:02:53,000 --> 00:03:01,000
+Nó là một tấm gương rất mỏng, linh hoạt nằm ở trung tâm hệ thống quang học thích ứng của E-ELT.
+
+32
+00:03:03,000 --> 00:03:10,000
+Hệ thống quang học thích ứng duỗi và uốn cong gương bằng những tác động nhỏ và có độ chính xác cao
+
+33
+00:03:10,020 --> 00:03:14,020
+để hạn chế hiệu ứng làm mờ ảnh do tác động bởi bầu khí quyển Trái Đất.
+
+34
+00:03:15,800 --> 00:03:21,000
+Điều này sẽ cho phép E-ELT chụp ảnh của nhiều thiên thể
+
+35
+00:03:21,000 --> 00:03:25,000
+sắc nét hơn cả Kính thiên văn Không gian Hubble lên đến 15 lần.
+
+36
+00:03:28,000 --> 00:03:33,440
+E-ELT sẽ được trang bị nhiều thiết bị khoa học hàng đầu thế giới
+
+37
+00:03:33,440 --> 00:03:37,000
+trở thành kính thiên văn mạnh nhất trên thế giới.
+
+38
+00:03:38,000 --> 00:03:41,300
+Công việc đã sẵn sàng để thiết kế những cỗ máy này,
+
+39
+00:03:41,300 --> 00:03:47,000
+giúp khai thác sức mạnh quan sát khổng lồ của kính thiên văn.
+
+40
+00:03:49,000 --> 00:03:52,800
+Đúng là không thể phủ nhận sự hoành tráng về mặt kỹ thuật,
+
+41
+00:03:53,000 --> 00:03:57,000
+cũng đừng quên rằng chúng ta làm tất cả là vì khoa học.
+
+42
+00:03:57,000 --> 00:04:01,480
+Là chiếc kính thiên văn lớn nhất và phức tạp nhất từng được xây dựng
+
+43
+00:04:01,740 --> 00:04:07,260
+E-ELT sẽ đưa chúng ta vào một kỷ nguyên mới trong lĩnh vực thiên văn học quan sát.
+
+44
+00:04:08,120 --> 00:04:11,980
+Tấm gương chính khổng lồ của kính sẽ làm hai việc
+
+45
+00:04:12,020 --> 00:04:17,020
+làm cho E-ELT trở nên nổi bật hơn nhiều so với thế hệ kính thiên văn lớn hiện tại.
+
+46
+00:04:18,020 --> 00:04:21,820
+Đầu tiên, E-ELT sẽ thu thập ánh sáng gấp 15 lần
+
+47
+00:04:21,820 --> 00:04:25,520
+so với bất kỳ kính thiên văn quang học nào khác đang hoạt động ngày nay,
+
+48
+00:04:25,520 --> 00:04:30,680
+cho phép các nhà khoa học quan sát nhiều thiên thể mờ hơn so với hiện tại.
+
+49
+00:04:31,520 --> 00:04:35,360
+Và thứ hai, khi kết hợp với hệ thống quang học thích ứng,
+
+50
+00:04:35,360 --> 00:04:41,000
+kính sẽ tạo ra hình ảnh sắc nét hơn và chi tiết hơn so với nhiều kính thiên văn khác.
+
+51
+00:04:49,000 --> 00:04:51,440
+Điều này sẽ cho phép các nhà thiên văn nghiên cứu
+
+52
+00:04:51,440 --> 00:04:55,320
+các hành tinh quay xung quanh ngôi sao với chi tiết đáng kinh ngạc.
+
+53
+00:04:56,400 --> 00:05:00,400
+Chúng ta sẽ tìm hiểu về sự hình thành của hành tinh và những điều kiện trên bề mặt của chúng.
+
+54
+00:05:02,000 --> 00:05:06,000
+Biết đâu chúng ta thậm chí có thể tìm thấy một hành tinh tương tự như Trái Đất,
+
+55
+00:05:06,000 --> 00:05:11,000
+và hy vọng tìm thấy bằng chứng về sự sống ở một thế giới khác.
+
+56
+00:05:13,700 --> 00:05:18,000
+Và những bí ẩn của Vũ Trụ sâu thẳm sẽ được tiết lộ bằng nhiều cách hoàn toàn mới.
+
+57
+00:05:19,820 --> 00:05:25,780
+E-ELT sẽ trả lời cho nhiều câu hỏi quan trọng về những gì đang diễn ra trong Vũ Trụ của chúng ta
+
+58
+00:05:25,780 --> 00:05:29,000
+và những điều mà có thể xảy đến trong tương lai
+
+59
+00:05:32,000 --> 00:05:37,000
+Nó sẽ cho phép chúng ta nghiên cứu về sự tiến hóa của các thiên hà từ thời sơ khai của Vũ Trụ,
+
+60
+00:05:37,240 --> 00:05:41,240
+và sẽ cho chúng ta biết thêm về một số sự kiện mãnh liệt nhất của tự nhiên,
+
+61
+00:05:41,240 --> 00:05:48,320
+khi lỗ đen tại trung tâm của nhiều thiên hà bồi đắp vật chất và trở thành nhân thiên hà hoạt động.
+
+62
+00:05:51,700 --> 00:05:57,000
+ESO có lịch sử phát triển lâu dài và tự hào về việc thúc đẩy sự phát triển của thiên văn học vượt xa hơn
+
+63
+00:05:57,000 --> 00:06:00,000
+- trong cả khoa học và kỹ thuật.
+
+64
+00:06:00,000 --> 00:06:05,440
+E-ELT là bước tiếp theo trong nhiệm vụ đặc biệt của ESO
+
+65
+00:06:05,440 --> 00:06:11,260
+- đúng hơn là nhiệm vụ đặc biệt của nhân loại - để làm sáng tỏ những bức màn bí ẩn của Vũ Trụ.
+
+66
+00:06:12,000 --> 00:06:17,000
+Đây thực sự là một bước tiến lớn, nhưng chưa hẳn là bước cuối cùng.
+
+67
+00:06:23,000 --> 00:06:26,800
+ESOcast được sản xuất tại ESO, Đài Thiên văn Phía Nam của châu Âu.
+
+68
+00:06:26,800 --> 00:06:33,380
+ESO thiết kế, xây dựng và vận hành nhiều kính thiên văn trên mặt đất tiên tiến nhất thế giới.
+
+69
+00:06:35,000 --> 00:06:39,000
+Transcription by ESO; translation by — Thanh Sang Mai

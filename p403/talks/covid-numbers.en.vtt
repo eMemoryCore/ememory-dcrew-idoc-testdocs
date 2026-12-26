@@ -1,0 +1,903 @@
+WEBVTT
+
+1
+00:00:02.980 --> 00:00:03.980
+Hi everyone.
+
+2
+00:00:03.980 --> 00:00:05.290
+My name is Pleuni Pennings.
+
+3
+00:00:05.290 --> 00:00:08.590
+I'm a professor at San
+Francisco State University.
+
+4
+00:00:08.590 --> 00:00:11.500
+I am making this video
+together with two colleagues,
+
+5
+00:00:11.500 --> 00:00:15.820
+Brandon Ogbunu from Brown
+University, and Senay Yitbarek
+
+6
+00:00:15.820 --> 00:00:17.710
+from UC Berkeley.
+
+7
+00:00:17.710 --> 00:00:19.390
+We want to tell you
+about the outbreak
+
+8
+00:00:19.390 --> 00:00:21.670
+of the new coronavirus,
+SARS-CoV-2,
+
+9
+00:00:21.670 --> 00:00:24.160
+that underlies COVID-19.
+
+10
+00:00:24.160 --> 00:00:27.550
+We're going to talk about
+how contagious this virus is,
+
+11
+00:00:27.550 --> 00:00:30.370
+how many people, ultimately,
+may get infected,
+
+12
+00:00:30.370 --> 00:00:33.340
+and what we can do
+to flatten the curve.
+
+13
+00:00:33.340 --> 00:00:36.850
+Flattening the curve means
+slowing down the epidemic
+
+14
+00:00:36.850 --> 00:00:42.250
+to prevent as many deaths and
+hospitalizations as possible.
+
+15
+00:00:42.250 --> 00:00:44.020
+I want to start
+with a disclaimer.
+
+16
+00:00:44.020 --> 00:00:47.320
+We are not COVID-19
+or SARS-CoV-2 experts
+
+17
+00:00:47.320 --> 00:00:49.210
+and we're not medical doctors.
+
+18
+00:00:49.210 --> 00:00:52.330
+But we do work on viruses
+and infectious disease
+
+19
+00:00:52.330 --> 00:00:53.950
+and we hope that this video can help
+
+20
+00:00:53.950 --> 00:00:57.630
+you understand the news better.
+
+21
+00:00:57.630 --> 00:01:00.530
+There are two characteristics
+of an epidemic that tell us
+
+22
+00:01:00.530 --> 00:01:03.260
+how afraid we should be.
+
+23
+00:01:03.260 --> 00:01:05.840
+One of them is how
+contagious it is.
+
+24
+00:01:05.840 --> 00:01:08.870
+The other is how virulent
+it is, that is, how
+
+25
+00:01:08.870 --> 00:01:13.530
+likely is it to cause harm
+or death in someone infected.
+
+26
+00:01:13.530 --> 00:01:16.665
+These are not the only important
+features of an epidemic,
+
+27
+00:01:16.665 --> 00:01:18.290
+but they are usually
+the places that we
+
+28
+00:01:18.290 --> 00:01:20.930
+start when describing one.
+
+29
+00:01:20.930 --> 00:01:23.960
+The contagiousness is often
+summarized by a number called
+
+30
+00:01:23.960 --> 00:01:25.940
+the basic reproduction number.
+
+31
+00:01:25.940 --> 00:01:28.220
+We will discuss this later.
+
+32
+00:01:28.220 --> 00:01:31.190
+But how dangerous a disease
+is for people infected
+
+33
+00:01:31.190 --> 00:01:38.580
+is often summarized by a number called
+the case fatality rate or CFR
+
+34
+00:01:38.580 --> 00:01:41.970
+The case fatality rate
+is a ratio of sorts.
+
+35
+00:01:41.970 --> 00:01:44.890
+It is the number of people who
+die of a disease
+
+36
+00:01:44.960 --> 00:01:48.830
+divided by the number
+of people who have been diagnosed with that disease.
+
+37
+00:01:48.830 --> 00:01:53.570
+For the novel coronavirus, we're talking about the
+fraction of people diagnosed
+
+38
+00:01:53.570 --> 00:01:56.270
+with the virus who have died.
+
+39
+00:01:56.270 --> 00:01:59.030
+One notable thing about
+the case fatality rate
+
+40
+00:01:59.030 --> 00:02:02.450
+is that it can be very
+easy to miscalculate.
+
+41
+00:02:02.450 --> 00:02:05.090
+For example, early
+in an epidemic,
+
+42
+00:02:05.090 --> 00:02:09.090
+the cases that stand
+out are often the worst ones--
+
+43
+00:02:09.090 --> 00:02:13.380
+people that die or people who
+suffer from serious disease.
+
+44
+00:02:13.380 --> 00:02:20.000
+The problem with this is
+that for COVID-19, many people have mild symptoms.
+
+45
+00:02:20.000 --> 00:02:24.610
+For example, if 500 people
+are diagnosed with the disease
+
+46
+00:02:24.610 --> 00:02:30.850
+and 10 of them die, one might
+determine a case fatality rate of 2%.
+
+47
+00:02:30.850 --> 00:02:33.190
+But what if more
+tests were conducted
+
+48
+00:02:33.190 --> 00:02:38.490
+and 500 more people were diagnosed,
+those who had very mild symptoms?
+
+49
+00:02:38.590 --> 00:02:46.800
+In this situation, the more
+accurate case fatality rate would be 1%.
+
+50
+00:02:47.320 --> 00:02:50.480
+One interesting feature
+of this outbreak
+
+51
+00:02:50.480 --> 00:02:54.550
+is how the case fatality rate varies
+across different subpopulations.
+
+52
+00:02:54.550 --> 00:02:56.900
+For example, the
+case fatality rate
+
+53
+00:02:56.900 --> 00:03:02.360
+appears relatively high among
+people over the age of 70.
+
+54
+00:03:02.360 --> 00:03:04.240
+Children under the age
+of 10, alternatively,
+
+55
+00:03:04.240 --> 00:03:06.880
+appear relatively unaffected.
+
+56
+00:03:06.880 --> 00:03:10.540
+In addition, the disease
+seems to really impact people
+
+57
+00:03:10.540 --> 00:03:13.410
+with prior health conditions.
+
+58
+00:03:13.410 --> 00:03:15.170
+The worry here is
+that people may not
+
+59
+00:03:15.170 --> 00:03:17.750
+take this virus seriously
+because it mostly
+
+60
+00:03:17.750 --> 00:03:22.460
+affects older folks as in,
+well, they're sick and old,
+
+61
+00:03:22.460 --> 00:03:25.160
+they're going to die
+of something anyway.
+
+62
+00:03:25.160 --> 00:03:28.100
+This is a really
+unfortunate view.
+
+63
+00:03:28.100 --> 00:03:30.380
+If viral outbreaks
+should teach us anything,
+
+64
+00:03:30.380 --> 00:03:32.510
+it's that we're all
+in this together.
+
+65
+00:03:32.510 --> 00:03:34.100
+I mean, the vast
+majority of people
+
+66
+00:03:34.100 --> 00:03:37.220
+know someone who may
+be seriously affected.
+
+67
+00:03:37.220 --> 00:03:40.550
+And all of these case
+fatality rates are averages.
+
+68
+00:03:40.550 --> 00:03:43.460
+At the end of the day, who
+knows how a given individual
+
+69
+00:03:43.460 --> 00:03:46.390
+will be affected?
+
+70
+00:03:46.390 --> 00:03:49.530
+Now that we have discussed
+the case fatality rate,
+
+71
+00:03:49.530 --> 00:03:53.010
+let's move on to talking about
+the famous and mysterious
+
+72
+00:03:53.010 --> 00:03:57.020
+metric called the basic
+reproduction number.
+
+73
+00:03:57.020 --> 00:03:59.370
+But before we
+begin, let's imagine
+
+74
+00:03:59.370 --> 00:04:04.170
+what it takes for an epidemic
+to spread in a population.
+
+75
+00:04:04.170 --> 00:04:11.390
+First, a susceptible individual
+gets infected by a virus.
+
+76
+00:04:11.390 --> 00:04:14.030
+Once an individual
+is infected, it
+
+77
+00:04:14.030 --> 00:04:16.940
+needs at least one other
+person for the virus
+
+78
+00:04:16.940 --> 00:04:19.709
+to spread in the population.
+
+79
+00:04:19.709 --> 00:04:23.120
+Once individuals infect
+more than one individual,
+
+80
+00:04:23.120 --> 00:04:26.840
+then the number of infections
+will increase exponentially--
+
+81
+00:04:26.840 --> 00:04:29.450
+as happens during an epidemic.
+
+82
+00:04:29.450 --> 00:04:33.860
+This is referred to as the basic
+reproduction number, also known
+
+83
+00:04:33.860 --> 00:04:36.110
+as R_0.
+
+84
+00:04:36.110 --> 00:04:39.920
+At the start of an epidemic,
+a single infected individual
+
+85
+00:04:39.920 --> 00:04:43.400
+will infect R_0
+more individuals.
+
+86
+00:04:43.400 --> 00:04:46.070
+After which, the newly
+infected individuals
+
+87
+00:04:46.070 --> 00:04:49.160
+will also infect R_0
+more individuals,
+
+88
+00:04:49.160 --> 00:04:55.180
+until the epidemic reaches
+a peak and slows down.
+
+89
+00:04:55.180 --> 00:04:59.360
+So how do scientists actually
+calculate the R_0?
+
+90
+00:04:59.360 --> 00:05:02.330
+There are different ways
+to calculate R_0.
+
+91
+00:05:02.330 --> 00:05:04.790
+One way is quite intuitive.
+
+92
+00:05:04.790 --> 00:05:07.310
+The number of people
+that someone infects
+
+93
+00:05:07.310 --> 00:05:08.870
+will depend on
+the number of days
+
+94
+00:05:08.870 --> 00:05:11.780
+they're infectious, the
+number of susceptible people
+
+95
+00:05:11.780 --> 00:05:14.750
+that they meet, and the
+chance that a meeting leads
+
+96
+00:05:14.750 --> 00:05:16.220
+to an infection.
+
+97
+00:05:16.220 --> 00:05:18.500
+Therefore, washing hands
+and avoiding crowds
+
+98
+00:05:18.500 --> 00:05:20.960
+reduces R_0.
+
+99
+00:05:20.960 --> 00:05:25.370
+We can slow the epidemic
+by keeping R_0 below 1
+
+100
+00:05:25.370 --> 00:05:30.750
+so that infected individuals
+are generating less infections.
+
+101
+00:05:30.750 --> 00:05:33.030
+The course of an
+epidemic depends
+
+102
+00:05:33.030 --> 00:05:36.820
+on a number of key
+epidemiological factors,
+
+103
+00:05:36.820 --> 00:05:41.430
+some of which scientists
+are still learning about.
+
+104
+00:05:41.430 --> 00:05:46.080
+First, there may be considerable
+presymptomatic infectiousness.
+
+105
+00:05:46.080 --> 00:05:49.110
+This makes early surveillance
+and control of this epidemic
+
+106
+00:05:49.110 --> 00:05:53.280
+crucial because transmission
+can potentially take place
+
+107
+00:05:53.280 --> 00:05:55.940
+before the onset of symptoms.
+
+108
+00:05:55.940 --> 00:05:59.840
+Asymptomatic cases are
+another uncertainty.
+
+109
+00:05:59.840 --> 00:06:04.490
+Estimates suggest that
+80% of COVID-19 cases
+
+110
+00:06:04.490 --> 00:06:07.220
+are mild or
+asymptomatic, implying
+
+111
+00:06:07.220 --> 00:06:12.080
+that symptom-based
+control is not enough.
+
+112
+00:06:12.080 --> 00:06:16.310
+Lastly, the length of the
+infectious period for COVID-19
+
+113
+00:06:16.310 --> 00:06:18.770
+remains an uncertainty.
+
+114
+00:06:18.770 --> 00:06:21.590
+For instance, influenza
+A has a relatively short
+
+115
+00:06:21.590 --> 00:06:23.270
+infectious period.
+
+116
+00:06:23.270 --> 00:06:26.330
+But in the case of
+COVID-19, it may last up
+
+117
+00:06:26.330 --> 00:06:30.080
+to 10 days or longer.
+
+118
+00:06:30.080 --> 00:06:32.480
+If we know the R_0,
+then we should know a lot
+
+119
+00:06:32.480 --> 00:06:35.540
+about how a disease
+is spread, right?
+
+120
+00:06:35.540 --> 00:06:38.000
+I mean, the R_0
+is super important
+
+121
+00:06:38.000 --> 00:06:40.130
+because it describes
+the potential for how
+
+122
+00:06:40.130 --> 00:06:43.080
+fast an epidemic can grow.
+
+123
+00:06:43.080 --> 00:06:45.060
+But like we
+mentioned earlier, it
+
+124
+00:06:45.060 --> 00:06:48.420
+describes the average number
+of secondary infections
+
+125
+00:06:48.420 --> 00:06:52.240
+in scenarios where no one has
+previously had the disease.
+
+126
+00:06:52.240 --> 00:06:54.600
+As you can imagine,
+in many situations,
+
+127
+00:06:54.600 --> 00:06:57.060
+some individuals have
+already had the disease
+
+128
+00:06:57.060 --> 00:07:00.150
+and so the R_0
+isn't so predictive.
+
+129
+00:07:00.150 --> 00:07:02.220
+It is not set in stone.
+
+130
+00:07:02.220 --> 00:07:04.440
+And many features of how
+an outbreak plays out
+
+131
+00:07:04.440 --> 00:07:08.950
+will influence these numbers,
+and especially the R_0.
+
+132
+00:07:08.950 --> 00:07:11.320
+We must be mindful of this.
+
+133
+00:07:11.320 --> 00:07:15.440
+And this explains why you
+see varying R_0 values
+
+134
+00:07:15.440 --> 00:07:18.040
+in so many different settings.
+
+135
+00:07:18.040 --> 00:07:20.600
+This continues to be
+an area of inquiry.
+
+136
+00:07:20.600 --> 00:07:24.610
+We're always curious as
+to why the disease appears
+
+137
+00:07:24.610 --> 00:07:29.028
+more contagious in some
+settings than others.
+
+138
+00:07:29.028 --> 00:07:31.320
+Well, I hope you've understood
+that R_0 influences
+
+139
+00:07:31.320 --> 00:07:33.690
+how fast the epidemic
+spreads, but also
+
+140
+00:07:33.690 --> 00:07:37.170
+that our behavior
+influences R_0.
+
+141
+00:07:37.170 --> 00:07:38.700
+Having many people
+in the same room,
+
+142
+00:07:38.700 --> 00:07:41.150
+often, will increase R_0.
+
+143
+00:07:41.150 --> 00:07:43.140
+But everyone staying
+home more often
+
+144
+00:07:43.140 --> 00:07:45.720
+and washing their
+hands very regularly,
+
+145
+00:07:45.720 --> 00:07:47.760
+that will reduce R_0.
+
+146
+00:07:47.760 --> 00:07:50.220
+That's why cities
+are canceling events.
+
+147
+00:07:50.220 --> 00:07:54.050
+They want to slow down
+the spread of this virus.
+
+148
+00:07:54.050 --> 00:07:56.200
+Well, some of you may think,
+does slowing down even
+
+149
+00:07:56.200 --> 00:07:57.640
+help anyone?
+
+150
+00:07:57.640 --> 00:07:59.980
+Aren't we all going to
+get infected anyways?
+
+151
+00:07:59.980 --> 00:08:04.090
+Well, slowing down can make
+a big difference, especially
+
+152
+00:08:04.090 --> 00:08:07.690
+on the number of people who get
+the infection at the same time.
+
+153
+00:08:07.690 --> 00:08:10.060
+If too many people get
+infected at the same time,
+
+154
+00:08:10.060 --> 00:08:13.530
+it will simply
+overwhelm our hospitals.
+
+155
+00:08:13.530 --> 00:08:17.400
+Imagine that 1% of the Americans
+were infected at the same time.
+
+156
+00:08:17.400 --> 00:08:19.890
+That's 3.3 million people.
+
+157
+00:08:19.890 --> 00:08:25.360
+Then imagine that 1% of those
+people need a bed in an ICU.
+
+158
+00:08:25.360 --> 00:08:27.810
+That's 33,000 people.
+
+159
+00:08:27.810 --> 00:08:31.890
+Well, that's more than one third
+of all ICU beds in the country.
+
+160
+00:08:31.890 --> 00:08:33.870
+And we really need these
+intensive care units
+
+161
+00:08:33.870 --> 00:08:35.130
+for the regular patients.
+
+162
+00:08:35.130 --> 00:08:37.330
+We don't have that space.
+
+163
+00:08:37.330 --> 00:08:40.740
+So we need to slow the epidemic
+so that we have enough hospital
+
+164
+00:08:40.740 --> 00:08:44.460
+beds, doctors, and nurses
+to take care of everyone.
+
+165
+00:08:44.460 --> 00:08:48.210
+Epidemiologists expect that
+ultimately, 20% to 60% of us
+
+166
+00:08:48.210 --> 00:08:50.280
+will get the coronavirus.
+
+167
+00:08:50.280 --> 00:08:54.870
+So my 1% example is
+really quite conservative.
+
+168
+00:08:54.870 --> 00:08:57.290
+But if we reduce R_0
+by washing our hands
+
+169
+00:08:57.290 --> 00:09:00.410
+and canceling events, we
+can flatten the curve.
+
+170
+00:09:00.410 --> 00:09:03.770
+And history shows that
+this is really possible.
+
+171
+00:09:03.770 --> 00:09:08.120
+During the 1918
+Spanish flu epidemic,
+
+172
+00:09:08.120 --> 00:09:12.650
+some cities were much
+faster with canceling events
+
+173
+00:09:12.650 --> 00:09:14.480
+and closing their schools.
+
+174
+00:09:14.480 --> 00:09:17.960
+And that saved a lot of lives.
+
+175
+00:09:17.960 --> 00:09:20.060
+This image shows
+the number of people
+
+176
+00:09:20.060 --> 00:09:22.670
+who died in the 1918
+Spanish flu epidemic
+
+177
+00:09:22.670 --> 00:09:25.970
+in Philadelphia and St. Louis.
+
+178
+00:09:25.970 --> 00:09:29.060
+Philadelphia waited two weeks
+before they canceled events,
+
+179
+00:09:29.060 --> 00:09:32.150
+whereas St. Lewis
+acted within two days.
+
+180
+00:09:32.150 --> 00:09:35.970
+You can see that the curve
+for St. Louis is much flatter
+
+181
+00:09:35.970 --> 00:09:38.120
+and the total number
+of people that died
+
+182
+00:09:38.120 --> 00:09:39.610
+was smaller in St. Louis.
+
+183
+00:09:42.250 --> 00:09:45.070
+So here's a message from
+us three researchers--
+
+184
+00:09:45.070 --> 00:09:47.640
+who use math to study biology--
+
+185
+00:09:47.640 --> 00:09:49.930
+to the governors, the
+mayors, the ministers,
+
+186
+00:09:49.930 --> 00:09:53.620
+and the presidents of this
+world, please, do your part
+
+187
+00:09:53.620 --> 00:09:56.800
+to reduce R_0 to
+flatten this curve.
+
+188
+00:09:56.800 --> 00:09:57.860
+Thank you for watching.
+
+189
+00:09:57.860 --> 00:10:00.870
+And let us know if you
+have any questions.

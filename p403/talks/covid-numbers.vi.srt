@@ -1,0 +1,898 @@
+1
+00:00:02,950 --> 00:00:04,010
+Xin chào mọi người.
+
+2
+00:00:04,010 --> 00:00:05,290
+Tôi tên là Pleuni Pennings.
+
+3
+00:00:05,290 --> 00:00:08,590
+Giáo sư của trường Đại học 
+Bang San Francisco.
+
+4
+00:00:08,590 --> 00:00:11,500
+Tôi làm video này cùng với
+hai đồng nghiệp--
+
+5
+00:00:11,500 --> 00:00:15,820
+Brandon Ogbunu đến từ Đại học Brown
+và Senay Yitbarek
+
+6
+00:00:15,820 --> 00:00:17,710
+đến từ UC Berkeley.
+
+7
+00:00:17,710 --> 00:00:19,390
+Chúng tôi muốn nói với bạn
+về sự bùng phát
+
+8
+00:00:19,390 --> 00:00:21,670
+chủng coronavirus mới, SARS-CoV-2,
+
+9
+00:00:21,670 --> 00:00:24,190
+hay dịch COVID-19.
+
+10
+00:00:24,190 --> 00:00:27,550
+Chúng tôi sẽ nói về cách thức
+truyền nhiễm của virus,
+
+11
+00:00:27,550 --> 00:00:30,370
+bao nhiêu người cuối cùng
+có thể bị nhiễm bệnh
+
+12
+00:00:30,370 --> 00:00:33,340
+và những gì chúng ta có thể làm
+để "làm phẳng" đường cong lây truyền (infection curve).
+
+13
+00:00:33,340 --> 00:00:36,850
+"Làm phẳng" đường cong lây truyền
+nghĩa là làm chậm quá trình phát tán của dịch
+
+14
+00:00:36,850 --> 00:00:42,220
+nhằm hạn chế số ca tử vong
+và nhập viện càng nhiều càng tốt.
+
+15
+00:00:42,220 --> 00:00:44,020
+Tôi muốn bắt đầu video này
+với sự phủ nhận.
+
+16
+00:00:44,020 --> 00:00:47,320
+Chúng tôi không phải là chuyên gia
+nghiên cứu COVID-19 và SARS-CoV-2,
+
+17
+00:00:47,320 --> 00:00:50,110
+và chúng tôi không phải là bác sĩ y khoa,
+nhưng chúng tôi làm việc
+
+18
+00:00:50,110 --> 00:00:52,330
+trên virus và các
+bệnh truyền nhiễm,
+
+19
+00:00:52,330 --> 00:00:53,950
+và chúng tôi hy vọng rằng
+video này sẽ giúp
+
+20
+00:00:53,950 --> 00:00:57,550
+các bạn nắm bắt thông tin tốt hơn
+
+21
+00:00:57,550 --> 00:01:00,520
+Có hai đặc điểm 
+mà chúng ta cần biết
+
+22
+00:01:00,520 --> 00:01:03,280
+và cần quan ngại đối với
+một dịch bệnh bất kỳ.
+
+23
+00:01:03,280 --> 00:01:05,860
+Thứ nhất là 
+sự truyền nhiễm
+
+24
+00:01:05,860 --> 00:01:08,020
+Thứ hai là
+độc lực của virus--
+
+25
+00:01:08,020 --> 00:01:10,990
+tức là khả năng gây chết
+và tổn hại tới cơ thể
+
+26
+00:01:10,990 --> 00:01:13,450
+nếu ai đó bị nhiễm bệnh.
+
+27
+00:01:13,450 --> 00:01:16,660
+Đây không phải là đặc điểm quan trọng duy nhất,
+
+28
+00:01:16,660 --> 00:01:20,840
+nhưng lại là đánh giá khởi đầu
+khi chúng ta mô tả dịch bệnh.
+
+29
+00:01:20,840 --> 00:01:23,980
+Sự lây nhiễm thường được 
+tóm tắt bởi một hệ số gọi là
+
+30
+00:01:23,980 --> 00:01:25,960
+'''Hệ số lây nhiễm cơ bản''' (R0).
+
+31
+00:01:25,960 --> 00:01:28,210
+Chúng tôi sẽ bàn về điều này sau.
+
+32
+00:01:28,210 --> 00:01:31,210
+Nhưng sự nguy hiểm đối với người nhiễm bệnh
+
+33
+00:01:31,210 --> 00:01:34,810
+thường được tóm tắt bởi một chỉ số
+gọi là '''Tỷ lệ tử vong ca bệnh'''
+
+34
+00:01:34,810 --> 00:01:38,580
+gọi tắt là '''CFR'''.
+
+35
+00:01:38,580 --> 00:01:41,970
+Tỷ lệ tử vong ca bệnh
+là một tỷ lệ với cách tính
+
+36
+00:01:41,970 --> 00:01:43,890
+Số người chết vì bệnh
+
+37
+00:01:43,890 --> 00:01:46,830
+chia cho số người mắc bệnh.
+
+38
+00:01:46,830 --> 00:01:48,960
+Trong trường hợp của virus corona này,
+
+39
+00:01:48,960 --> 00:01:51,570
+chúng tôi đề cập đên tỷ lệ người
+
+40
+00:01:51,570 --> 00:01:55,270
+nhiễm virus đã tử vong.
+
+41
+00:01:55,270 --> 00:01:58,030
+Một điều đáng lưu tâm về 
+tỷ lệ tử vong ca bệnh
+
+42
+00:01:58,030 --> 00:02:01,450
+là tính toán rất dễ
+đẻ ra nhiều sai sót.
+
+43
+00:02:01,450 --> 00:02:04,060
+Ví dụ, trong giai đoạn khởi phát
+của dịch bệnh
+
+44
+00:02:04,060 --> 00:02:07,090
+những trường hợp nổi bật
+là những trường hợp diễn biến xấu nhất--
+
+45
+00:02:07,090 --> 00:02:12,280
+những người tử vong hoặc những người mắc bệnh
+diễn biến theo chiều hướng nghiêm trọng.
+
+46
+00:02:12,280 --> 00:02:16,270
+Vấn đề mà COVID-19
+gây ra là
+
+47
+00:02:16,270 --> 00:02:20,730
+nhiều người mắc bệnh
+có triệu chứng rất nhẹ.
+
+48
+00:02:20,730 --> 00:02:26,420
+Ví dụ: nếu 500 người có biểu hiện
+các triệu chứng của bệnh
+
+49
+00:02:26,420 --> 00:02:30,200
+và 10 người trong số họ tử vong,
+bạn sẽ xác định tỷ lệ tử vong ca bệnh
+
+50
+00:02:30,200 --> 00:02:32,510
+là 2%.
+
+51
+00:02:32,510 --> 00:02:35,720
+Nhưng điều gì sẽ xảy ra nếu có thêm
+500 người thực sự
+
+52
+00:02:35,720 --> 00:02:39,950
+bị nhiễm bệnh nhưng có triệu chứng rất nhẹ 
+đến nỗi họ
+
+53
+00:02:39,950 --> 00:02:41,960
+không cần đi chẩn đoán?
+
+54
+00:02:41,960 --> 00:02:45,770
+Trong tình huống này, tỷ lệ tử vong ca bệnh chính xác hơn
+
+55
+00:02:45,770 --> 00:02:48,780
+sẽ phải là 1%.
+
+56
+00:02:48,780 --> 00:02:52,440
+Đây là một thách thức không ngừng đối với 
+ngành y tế công cộng--
+
+57
+00:02:52,440 --> 00:02:56,430
+báo cáo về các con số mới nhất
+và thực tế nhất trong khi 
+
+58
+00:02:56,430 --> 00:02:58,845
+phải để ý rằng những con số ước tính này
+có thể thay đổi.
+
+59
+00:03:02,910 --> 00:03:05,100
+Một đặc điểm thú vị 
+của đợt bùng phát này
+
+60
+00:03:05,100 --> 00:03:05,170
+--
+
+61
+00:03:05,170 --> 00:03:09,450
+là tỷ lệ tử vong ca bệnh khác nhau giữa 
+các nhóm dân cư khác nhau.
+
+62
+00:03:09,450 --> 00:03:11,520
+Lấy ví dụ, tỷ lệ tử vong ca bệnh
+
+63
+00:03:11,520 --> 00:03:16,980
+tương đối cao đối với người trên 70 tuổi.
+
+64
+00:03:16,980 --> 00:03:19,860
+Trẻ em dưới tuổi 10, thay vào đó,
+
+65
+00:03:19,860 --> 00:03:22,470
+hầu như không bị ảnh hưởng
+
+66
+00:03:22,470 --> 00:03:26,160
+Ngoài ra, căn bệnh này có vẻ như 
+thực sự tác động đến những người
+
+67
+00:03:26,160 --> 00:03:28,920
+có tình trạng sức khỏe trước đó.
+
+68
+00:03:28,920 --> 00:03:30,780
+Điều đáng lo ngại ở đây là
+một số người 
+
+69
+00:03:30,780 --> 00:03:33,900
+không coi trọng loại virus này,
+bởi vì nó chủ yếu ảnh hưởng đến
+
+70
+00:03:33,900 --> 00:03:38,080
+những người lớn tuổi,
+giống như kiểu "Ừ thì, người già dễ mắc bệnh.
+
+71
+00:03:38,080 --> 00:03:40,770
+Thế là đúng quy luật
+sinh lão bệnh tử."
+
+72
+00:03:40,770 --> 00:03:43,710
+Đây thực sự là một
+quan điểm sai lầm
+
+73
+00:03:43,710 --> 00:03:46,090
+Các đợt bùng phát trước đây đã dạy chúng ta
+
+74
+00:03:46,090 --> 00:03:48,120
+rằng cần phải quan tâm lẫn nhau.
+
+75
+00:03:48,120 --> 00:03:49,710
+Ý tôi là, đại đa số
+mọi người
+
+76
+00:03:49,710 --> 00:03:52,830
+biết đối tượng nào dễ
+bị ảnh hưởng nghiêm trọng.
+
+77
+00:03:52,830 --> 00:03:56,120
+Và nhờ có tất cả các chỉ số tỷ lệ tử vong ca nhiễm
+được thống kê,
+
+78
+00:03:56,120 --> 00:03:59,250
+cuối ngày, chúng ta biết
+một số cá nhân nhất định
+
+79
+00:03:59,250 --> 00:03:59,850
+sẽ bị ảnh hưởng.
+
+80
+00:04:02,510 --> 00:04:05,650
+Chúng ta đã bàn về
+tỷ lệ tử vong ca nhiễm,
+
+81
+00:04:05,650 --> 00:04:09,130
+bây giờ hãy bàn về
+một số liệu khá nổi tiếng nhưng khó hiểu
+
+82
+00:04:09,130 --> 00:04:13,060
+tên là '''Hệ số sinh sản cơ bản''' (basic
+reproduction number)
+
+83
+00:04:13,060 --> 00:04:15,490
+Nhưng trước khi chúng ta bắt đầu, 
+hãy thử tưởng tượng
+
+84
+00:04:15,490 --> 00:04:20,279
+để một dịch bệnh lây lan trong quần thể
+cần những yếu tố cần thiết nào.
+
+85
+00:04:20,279 --> 00:04:27,510
+Đầu tiên, một cá thể nhạy cảm
+bị nhiễm virus
+
+86
+00:04:27,510 --> 00:04:30,150
+Một khi cá thể
+bị nhiễm virus,
+
+87
+00:04:30,150 --> 00:04:33,060
+cần ít nhất một các thể nữa bị nhiễm
+
+88
+00:04:33,060 --> 00:04:35,820
+để lây lan ra quần thể.
+
+89
+00:04:35,820 --> 00:04:39,230
+Khi một cá thể lây lan
+với số lượng nhiều hơn một cá thể,
+
+90
+00:04:39,230 --> 00:04:42,950
+số lượng bị nhiễm sẽ tăng
+theo cấp số nhân,
+
+91
+00:04:42,950 --> 00:04:45,590
+dẫn đến dịch bệnh.
+
+92
+00:04:45,590 --> 00:04:49,970
+Ví dụ minh họa cho khái niệm 
+ '''Hệ số sinh sản cơ bản''', viết tắt
+
+93
+00:04:49,970 --> 00:04:52,230
+là R0.
+
+94
+00:04:52,230 --> 00:04:56,040
+Khi bùng phát dịch,
+một cá thể bị nhiễm bệnh
+
+95
+00:04:56,040 --> 00:05:01,080
+sẽ lây nhiễm cho R0 cá thể,
+sau đó mỗi cá thể mới bị nhiễm bệnh
+
+96
+00:05:01,080 --> 00:05:04,020
+lại lây tiếp cho R0 cá thể khác.
+
+97
+00:05:04,020 --> 00:05:11,210
+cho đến khi dịch bệnh đạt đỉnh
+và diễn biến chậm xuống.
+
+98
+00:05:11,210 --> 00:05:15,550
+Làm thế nào mà các nhà khoa học
+tính toán được hệ số R0?
+
+99
+00:05:15,550 --> 00:05:18,450
+Có nhiều cách khác nhau
+đê tính R0.
+
+100
+00:05:18,450 --> 00:05:20,910
+Một cách khá trực quan.
+
+101
+00:05:20,910 --> 00:05:23,430
+Số người nhiễm bệnh
+
+102
+00:05:23,430 --> 00:05:25,990
+sẽ phụ thuộc vào số ngày họ lây nhiễm,
+
+103
+00:05:25,990 --> 00:05:27,900
+số người nhạy cảm mà họ gặp
+
+104
+00:05:28,900 --> 00:05:30,840
+và khả năng dẫn đến
+
+105
+00:05:30,840 --> 00:05:32,410
+nhiễm khuẩn
+
+106
+00:05:32,410 --> 00:05:37,070
+Do đó, biện pháp rửa tay và tránh tụ tập đông người
+giúp làm giảm R0.
+
+107
+00:05:37,070 --> 00:05:41,480
+Chúng ta có thể làm chậm quá trình phát tán
+dịch bằng cách duy trì R0 nhỏ hơn 1
+
+108
+00:05:41,480 --> 00:05:46,870
+tức là cá nhân bị nhiễm bệnh
+ít gây phát tán cho người lành.
+
+109
+00:05:46,870 --> 00:05:49,150
+Diễn biến của một bệnh dịch
+
+110
+00:05:49,150 --> 00:05:52,940
+phụ thuộc vào một số yếu tố
+dịch tễ học chính,
+
+111
+00:05:52,940 --> 00:05:57,550
+mà một trong số đó các nhà khoa học 
+vẫn còn đang nghiên cứu.
+
+112
+00:05:57,550 --> 00:06:02,180
+Đầu tiên, có một lượng đáng kể
+số trường hợp nhiễm trùng tiền triệu chứng.
+
+113
+00:06:02,180 --> 00:06:05,230
+Điều này làm cho việc giám sát
+và kiểm soát sớm dịch bệnh này
+
+114
+00:06:05,230 --> 00:06:09,400
+là vô cùng quan trọng,
+bởi vì sự lây truyền có thể xảy ra
+
+115
+00:06:09,400 --> 00:06:12,050
+trước khi xuất hiện các triệu chứng.
+
+116
+00:06:12,050 --> 00:06:15,960
+Trường hợp không có triệu chứng
+là khó có thể lường trước được.
+
+117
+00:06:15,960 --> 00:06:20,610
+Ước tính cho thấy 
+80% trường hợp mắc COVID-19
+
+118
+00:06:20,610 --> 00:06:23,340
+là nhẹ hoặc
+không có triệu chứng,
+
+119
+00:06:23,340 --> 00:06:28,260
+ngụ ý rằng kiểm soát dựa trên 
+triệu chứng xuất hiện là không đủ.
+
+120
+00:06:28,260 --> 00:06:32,490
+Cuối cùng, thời gian kéo dài thời kỳ lây nhiễm
+đối với COVID-19
+
+121
+00:06:32,490 --> 00:06:34,950
+vẫn còn là một dấu hỏi.
+
+122
+00:06:34,950 --> 00:06:37,770
+Chẳng hạn, cúm A có
+thời gian lây nhiễm
+
+123
+00:06:37,770 --> 00:06:39,550
+tương đối ngắn.
+
+124
+00:06:39,550 --> 00:06:42,510
+Nhưng với trường hợp
+COVID-19, nó có thể kéo dài
+
+125
+00:06:42,510 --> 00:06:44,190
+đến 10 ngày hoặc lâu hơn.
+
+126
+00:06:46,860 --> 00:06:49,260
+Nếu xác định được R0, chúng ta
+sẽ lường trước được
+
+127
+00:06:49,260 --> 00:06:52,320
+cách thức mà dịch bệnh
+lan truyền, phải vậy không?
+
+128
+00:06:52,320 --> 00:06:54,780
+Ý tôi là R0 là chỉ số
+vô cùng quan trọng,
+
+129
+00:06:54,780 --> 00:06:56,910
+bởi vì nó mô tả khả năng một dịch bệnh
+
+130
+00:06:56,910 --> 00:06:59,830
+lây lan với tốc độ như thế nào.
+
+131
+00:06:59,830 --> 00:07:01,850
+Nhưng như chúng tôi đã đề cập trước đó, nó
+
+132
+00:07:01,850 --> 00:07:05,210
+mô tả con số trung bình của 
+nhiễm trùng thứ cấp
+
+133
+00:07:05,210 --> 00:07:09,030
+trong bối cảnh trước đây không có người nào
+mắc bệnh
+
+134
+00:07:09,030 --> 00:07:11,390
+Bạn có thể tưởng tượng
+trong nhiều tình huống,
+
+135
+00:07:11,390 --> 00:07:13,920
+một số cá nhân đã mắc bệnh,
+
+136
+00:07:13,920 --> 00:07:16,940
+và vì vậy hệ số R0 không
+dễ dự đoán như vậy.
+
+137
+00:07:16,940 --> 00:07:19,880
+Hệ số không được thiết lập
+và nhiều thuộc tính của 
+
+138
+00:07:19,880 --> 00:07:23,170
+một ổ dịch sẽ ảnh hưởng đến 
+độ chính xác của những chỉ số,
+
+139
+00:07:23,170 --> 00:07:25,750
+đặc biệt là R0.
+
+140
+00:07:25,750 --> 00:07:28,090
+Chúng ta phải lưu tâm về điều này.
+
+141
+00:07:28,090 --> 00:07:32,230
+Và điều này giải thích tại sao 
+bạn lại thấy các giá trị R0 khác nhau
+
+142
+00:07:32,230 --> 00:07:34,910
+Trong một biểu đồ.
+
+143
+00:07:34,910 --> 00:07:37,400
+Đây là biểu đồ điều tra một khu vực.
+
+144
+00:07:37,400 --> 00:07:41,410
+Chúng ta luôn tò mò về 
+lý do tại sao một căn bệnh
+
+145
+00:07:41,410 --> 00:07:44,650
+dễ lây lan hơn ở một số khu vực
+hơn những khu vực khác.
+
+146
+00:07:44,650 --> 00:07:46,960
+Chà, tôi hy vọng bạn hiểu rằng R0 
+
+147
+00:07:46,960 --> 00:07:50,620
+không chỉ phản ảnh đến cách thức
+lây lan dịch bệnh, mà chính cách hành xử của chúng ta
+
+148
+00:07:50,620 --> 00:07:52,790
+cũng ảnh hưởng đến R0.
+
+149
+00:07:52,790 --> 00:07:56,800
+Nhiều người ở trong cùng một không gian
+khi đi chơi sẽ gia tăng R0.
+
+150
+00:07:56,800 --> 00:07:59,840
+Nhưng mọi người chịu ngồi yên nhà
+và rửa tay
+
+151
+00:07:59,840 --> 00:08:01,370
+thường xuyên--
+
+152
+00:08:01,370 --> 00:08:03,410
+sẽ giúp giảm R0.
+
+153
+00:08:03,410 --> 00:08:05,870
+Đây chính là lý do tại sao mà
+thành phố phải hủy bỏ các sự kiện.
+
+154
+00:08:05,870 --> 00:08:09,600
+Họ muốn làm chậm
+sự lây lan của virus.
+
+155
+00:08:09,600 --> 00:08:10,980
+Vâng, trong số bạn đang xem video này
+có thể nghĩ,
+
+156
+00:08:10,980 --> 00:08:13,290
+việc làm chậm lây lan 
+là kéo dài thời gian xảy ra dịch--
+
+157
+00:08:13,290 --> 00:08:16,230
+sao không lay lan hết
+luôn cho xong cả thể?
+
+158
+00:08:16,230 --> 00:08:20,340
+Việc làm chậm lây lan
+tạo nên sự khác biệt lớn, đặc biệt
+
+159
+00:08:20,340 --> 00:08:23,940
+là số lượng người bị nhiễm bệnh
+'''cùng một lúc'''.
+
+160
+00:08:23,940 --> 00:08:26,310
+Nếu quá nhiều người nhiễm bệnh
+'''cùng một lúc''',
+
+161
+00:08:26,310 --> 00:08:29,780
+sẽ dẫn đến
+quá tải bệnh viện.
+
+162
+00:08:29,780 --> 00:08:33,650
+Tưởng tượng là 1% dân số Mỹ
+đều bị nhiễm bệnh cùng một lúc.
+
+163
+00:08:33,650 --> 00:08:36,240
+Tức là 3,3 triệu người.
+
+164
+00:08:36,240 --> 00:08:41,510
+Tưởng tượng tiếp là 1% trong số họ cần
+nằm trong phòng hồi sức tích cực (ICU).
+
+165
+00:08:41,510 --> 00:08:44,059
+Tức là 33 000 người.
+
+166
+00:08:44,059 --> 00:08:48,140
+Thế tức là chiếm 1/3
+tổng số giường bệnh trong phòng HSTC.
+
+167
+00:08:48,140 --> 00:08:50,120
+Hãy tưởng tượng đến cảnh
+
+168
+00:08:50,120 --> 00:08:53,480
+những bệnh nhân mắc bệnh khác 
+không còn giường để nằm.
+
+169
+00:08:53,480 --> 00:08:55,990
+Việc làm chậm quá trình phát tán dịch
+giúp ta bố trí đủ bệnh viện
+
+170
+00:08:55,990 --> 00:09:00,710
+giường, bác sĩ và điều dưỡng 
+để có thể chăm sóc mọi người
+
+171
+00:09:00,710 --> 00:09:03,460
+Các nhà dịch tễ học ước tính 
+cuối cùng, 20% đến 60% trong số chúng ta
+
+172
+00:09:03,460 --> 00:09:04,530
+sẽ nhiễm virus corona.
+
+173
+00:09:04,530 --> 00:09:07,120
+Như vậy ví dụ 1% mà tôi nêu trên
+thực sự khá là hẹp hòi.
+
+174
+00:09:07,120 --> 00:09:10,650
+Nhưng nếu chúng ta giảm R0 bằng cách
+rửa tay hoặc hoãn sự kiện,
+
+175
+00:09:10,650 --> 00:09:11,660
+chúng ta sẽ "làm phẳng" đường cong lây truyền.
+
+176
+00:09:11,660 --> 00:09:13,020
+Và lich sử cho thấy
+việc này có thể thực hiện được.
+
+177
+00:09:13,020 --> 00:09:14,370
+Trong dịch cúm Tây Ban Nha 1918
+
+178
+00:09:14,370 --> 00:09:18,900
+một số thành phố nhanh chóng
+hoãn tổ chức sự kiện
+
+179
+00:09:18,900 --> 00:09:20,730
+và đóng cửa trường học.
+
+180
+00:09:20,730 --> 00:09:24,210
+Nhiều sinh mạng được cứu chữa.
+
+181
+00:09:24,210 --> 00:09:26,280
+Biểu đồ này
+thể hiện số người
+
+182
+00:09:26,280 --> 00:09:28,920
+tử vong trong
+dịch cúm Tây Ban Nha 1918
+
+183
+00:09:28,920 --> 00:09:32,220
+tại Philadelphia và St. Louis.
+
+184
+00:09:32,220 --> 00:09:35,310
+Philadelphia mất tận hai tuần mới
+ra lệnh hoãn sự kiện
+
+185
+00:09:35,310 --> 00:09:38,400
+trong khi đó St. Louis 
+hành động chỉ có hai ngày
+
+186
+00:09:38,400 --> 00:09:42,220
+Bạn có thể thấy đường cong ở
+St. Louis "bằng phẳng" hơn
+
+187
+00:09:42,220 --> 00:09:43,850
+và số người tử vong ít hơn.
+
+188
+00:09:43,500 --> 00:09:50,320
+Do vậy đây chính là thông điệp mà chúng tôi, ba nhà nghiên cứu 
+áp dụng toán học trong nghiên cứu sinh học,
+
+189
+00:09:50,320 --> 00:09:51,890
+gửi gắm cho các bạn,
+
+190
+00:09:51,890 --> 00:09:53,180
+cho các thống đốc, thị trưởng, bộ trưởng,
+
+191
+00:09:53,180 --> 00:09:55,850
+và tổng thống, chính phủ trên
+toàn thế giới
+
+192
+00:09:55,850 --> 00:10:00,025
+hãy thực hiện mọi biện pháp để
+làm giảm R0, "làm phẳng" đường cong này.
+
+193
+00:10:00,025 --> 00:10:02,400
+Cảm ơn các bạn
+đã theo dõi và nếu các bạn có câu hỏi nào
+
+194
+00:10:02,400 --> 00:10:05,120
+hãy nhắn cho chúng tôi biết nhé.
