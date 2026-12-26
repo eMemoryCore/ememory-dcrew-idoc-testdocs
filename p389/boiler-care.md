@@ -1,0 +1,5 @@
+# Care of the boiler B-3
+
+A chimney check of B-3 is made each October. The work is written in the book of the shift, with the hour and the name.
+
+Who finds a fault on the boiler B-3 tells the leader of the shift and puts a red card on it.
